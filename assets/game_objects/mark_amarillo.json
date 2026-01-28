@@ -1,0 +1,38 @@
+{
+    "hierarchy": {
+        "name": "mark_amarillo",
+        "children": [
+            {
+                "name": "circle_1",
+                "children": [
+                    {
+                        "name": "circle_2"
+                    }
+                ]
+            }
+        ],
+        "animations": [
+            "city_mark_elpaso"
+        ]
+    },
+    "properties": {
+        "circle_1": {
+            "file": "blue_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.7,
+                "y": -0.8
+            },
+            "type": "sprite"
+        },
+        "circle_1/circle_2": {
+            "file": "yellow_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        }
+    }
+}

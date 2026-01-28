@@ -1,0 +1,79 @@
+{
+    "name": "hat_left",
+    "speed": 1,
+    "mode": "normal",
+    "data": {
+        "__this__": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -15.7,
+                        -57
+                    ]
+                },
+                {
+                    "frame": 83,
+                    "value": [
+                        -15.9,
+                        -60.7
+                    ]
+                },
+                {
+                    "frame": 350,
+                    "value": [
+                        -17.8,
+                        -63.4
+                    ]
+                },
+                {
+                    "frame": 4000,
+                    "value": [
+                        -17.8,
+                        -63.4
+                    ]
+                },
+                {
+                    "frame": 4083,
+                    "value": [
+                        -16.8,
+                        -59.1
+                    ]
+                },
+                {
+                    "frame": 4350,
+                    "value": [
+                        -15.7,
+                        -57
+                    ]
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 83,
+                    "value": -5.14
+                },
+                {
+                    "frame": 350,
+                    "value": -9
+                },
+                {
+                    "frame": 4000,
+                    "value": -9
+                },
+                {
+                    "frame": 4083,
+                    "value": -3
+                },
+                {
+                    "frame": 4350,
+                    "value": 0
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{"frames": [
+
+{
+	"filename": "upsel_woodpanel.png",
+	"frame": {"x":2,"y":2,"w":1280,"h":353},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1280,"h":353},
+	"sourceSize": {"w":1280,"h":353}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "backgrounds.png",
+	"format": "RGBA8888",
+	"size": {"w":1284,"h":357},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:b5bb88679933d92ec3f132d885952708:758d0f9227b022733064d774e1e8f022:1836745ac32ecf968ba152c8ba5049a3$"
+}
+}

@@ -1,0 +1,84 @@
+{"frames": [
+
+{
+	"filename": "blue_container.png",
+	"frame": {"x":2,"y":2,"w":41,"h":85},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":85},
+	"sourceSize": {"w":41,"h":85}
+},
+{
+	"filename": "exit.png",
+	"frame": {"x":2,"y":89,"w":25,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":20},
+	"sourceSize": {"w":25,"h":20}
+},
+{
+	"filename": "freechips_icon.png",
+	"frame": {"x":88,"y":82,"w":38,"h":37},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":37},
+	"sourceSize": {"w":38,"h":37}
+},
+{
+	"filename": "name_container.png",
+	"frame": {"x":263,"y":73,"w":104,"h":47},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":47},
+	"sourceSize": {"w":104,"h":47}
+},
+{
+	"filename": "name_container2.png",
+	"frame": {"x":131,"y":73,"w":130,"h":47},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":130,"h":47},
+	"sourceSize": {"w":130,"h":47}
+},
+{
+	"filename": "orange01.png",
+	"frame": {"x":88,"y":2,"w":41,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":78},
+	"sourceSize": {"w":41,"h":78}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":312,"y":2,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+},
+{
+	"filename": "yellow_button2.png",
+	"frame": {"x":131,"y":2,"w":179,"h":69},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":179,"h":69},
+	"sourceSize": {"w":179,"h":69}
+},
+{
+	"filename": "yellow_container.png",
+	"frame": {"x":45,"y":2,"w":41,"h":85},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":85},
+	"sourceSize": {"w":41,"h":85}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_confirmation.png",
+	"format": "RGBA8888",
+	"size": {"w":382,"h":122},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5359b88429f12c7559c91ab3dd258136:adad9853b535aa976575d1596959c278:4c97192e7edb16f1c65f00e215bdca9f$"
+}
+}

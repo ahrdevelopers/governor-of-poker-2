@@ -1,0 +1,996 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "american",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "english",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "dutch",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "german",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "french",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "italian",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "spanish",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "brazilian",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "russian",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "indonesian",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "malaysian",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "thai",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "chinese",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "japanese",
+                        "children": [
+                            {
+                                "name": "disabled",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "active",
+                                "children": [
+                                    {
+                                        "name": "border"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "button_ok",
+                        "children": [
+                            {
+                                "name": "ok"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "title"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 560.4,
+                "height": 631.5
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "container/american": {
+            "position": {
+                "x": -172.5,
+                "y": -179.7
+            },
+            "type": "container"
+        },
+        "container/american/disabled": {
+            "file": "american.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/american/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/american/active": {
+            "file": "american.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/american/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/english": {
+            "position": {
+                "x": 0.5,
+                "y": -179.7
+            },
+            "type": "container"
+        },
+        "container/english/disabled": {
+            "file": "english.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/english/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/english/active": {
+            "file": "english.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/english/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/dutch": {
+            "position": {
+                "x": 172.5,
+                "y": -179.7
+            },
+            "type": "container"
+        },
+        "container/dutch/disabled": {
+            "file": "dutch.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/dutch/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/dutch/active": {
+            "file": "dutch.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/dutch/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/german": {
+            "position": {
+                "x": -172.5,
+                "y": -82.7
+            },
+            "type": "container"
+        },
+        "container/german/disabled": {
+            "file": "german.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/german/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/german/active": {
+            "file": "german.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/german/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/french": {
+            "position": {
+                "x": 0.5,
+                "y": -82.7
+            },
+            "type": "container"
+        },
+        "container/french/disabled": {
+            "file": "french.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/french/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/french/active": {
+            "file": "french.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": -0.1
+            },
+            "type": "button"
+        },
+        "container/french/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/italian": {
+            "position": {
+                "x": 172.5,
+                "y": -82.7
+            },
+            "type": "container"
+        },
+        "container/italian/disabled": {
+            "file": "italian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/italian/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": -0.5
+            },
+            "type": "sprite"
+        },
+        "container/italian/active": {
+            "file": "italian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/italian/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/spanish": {
+            "position": {
+                "x": -172.5,
+                "y": 12.3
+            },
+            "type": "container"
+        },
+        "container/spanish/disabled": {
+            "file": "spanish.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/spanish/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/spanish/active": {
+            "file": "spanish.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/spanish/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/brazilian": {
+            "position": {
+                "x": 0.5,
+                "y": 12.3
+            },
+            "type": "container"
+        },
+        "container/brazilian/disabled": {
+            "file": "brazilian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/brazilian/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/brazilian/active": {
+            "file": "brazilian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/brazilian/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/russian": {
+            "position": {
+                "x": 172.5,
+                "y": 12.3
+            },
+            "type": "container"
+        },
+        "container/russian/disabled": {
+            "file": "russian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/russian/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/russian/active": {
+            "file": "russian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/russian/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/indonesian": {
+            "position": {
+                "x": -172.5,
+                "y": 104.3
+            },
+            "type": "container"
+        },
+        "container/indonesian/disabled": {
+            "file": "indonesian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/indonesian/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/indonesian/active": {
+            "file": "indonesian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/indonesian/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/malaysian": {
+            "position": {
+                "x": 0.5,
+                "y": 104.3
+            },
+            "type": "container"
+        },
+        "container/malaysian/disabled": {
+            "file": "malaysian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/malaysian/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/malaysian/active": {
+            "file": "malaysian.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/malaysian/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/thai": {
+            "position": {
+                "x": 172.5,
+                "y": 104.3
+            },
+            "type": "container"
+        },
+        "container/thai/disabled": {
+            "file": "thai.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/thai/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/thai/active": {
+            "file": "thai.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/thai/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/chinese": {
+            "position": {
+                "x": -172.5,
+                "y": 202.3
+            },
+            "type": "container"
+        },
+        "container/chinese/disabled": {
+            "file": "chinese.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/chinese/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/chinese/active": {
+            "file": "chinese.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/chinese/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/japanese": {
+            "position": {
+                "x": 0.5,
+                "y": 202.3
+            },
+            "type": "container"
+        },
+        "container/japanese/disabled": {
+            "file": "japanese.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/japanese/disabled/border": {
+            "file": "flagborder_inactive.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/japanese/active": {
+            "file": "japanese.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/japanese/active/border": {
+            "file": "flagborder_select.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0.6,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/button_ok": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 209.9,
+                "height": 69.7
+            },
+            "position": {
+                "x": -0.1,
+                "y": 309.5
+            },
+            "type": "button"
+        },
+        "container/button_ok/ok": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "OK",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -0.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "LANGUAGE",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -285.5
+            },
+            "type": "text"
+        }
+    }
+}

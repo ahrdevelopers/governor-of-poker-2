@@ -1,0 +1,784 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "flower_left"
+                    },
+                    {
+                        "name": "flower_right"
+                    },
+                    {
+                        "name": "day"
+                    },
+                    {
+                        "name": "day_number"
+                    },
+                    {
+                        "name": "progress"
+                    },
+                    {
+                        "name": "progress_bar_base",
+                        "children": [
+                            {
+                                "name": "progress_bar"
+                            },
+                            {
+                                "name": "number_full"
+                            },
+                            {
+                                "name": "number_empty"
+                            },
+                            {
+                                "name": "arrow"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "score_container",
+                        "children": [
+                            {
+                                "name": "score_text"
+                            },
+                            {
+                                "name": "score_number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "played_container1",
+                        "children": [
+                            {
+                                "name": "played_1"
+                            },
+                            {
+                                "name": "played_number1"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "profit_container1",
+                        "children": [
+                            {
+                                "name": "profit_1"
+                            },
+                            {
+                                "name": "profit_number1"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "played_container2",
+                        "children": [
+                            {
+                                "name": "played_2"
+                            },
+                            {
+                                "name": "played_number2"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "profit_container2",
+                        "children": [
+                            {
+                                "name": "profit_2"
+                            },
+                            {
+                                "name": "profit_number2"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "house_bar_base",
+                        "children": [
+                            {
+                                "name": "house_bar"
+                            },
+                            {
+                                "name": "number_full"
+                            },
+                            {
+                                "name": "number_empty"
+                            },
+                            {
+                                "name": "arrow",
+                                "children": [
+                                    {
+                                        "name": "houses"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "button",
+                        "children": [
+                            {
+                                "name": "button_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "line_1"
+                    },
+                    {
+                        "name": "line_2"
+                    },
+                    {
+                        "name": "line_3"
+                    },
+                    {
+                        "name": "line_4"
+                    },
+                    {
+                        "name": "line_5"
+                    },
+                    {
+                        "name": "line_6"
+                    },
+                    {
+                        "name": "line_7"
+                    },
+                    {
+                        "name": "tournament"
+                    },
+                    {
+                        "name": "cash"
+                    },
+                    {
+                        "name": "house_text"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "stats_container.png",
+            "image": "TILED",
+            "size": {
+                "width": 507,
+                "height": 648
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER"
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 35
+            },
+            "text": "ESTADÍSTICAS",
+            "align": "center",
+            "stroke": "#624029",
+            "strokeThickness": 6,
+            "position": {
+                "x": 0,
+                "y": -250.3
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/flower_left": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -154.5,
+                "y": -256.4
+            },
+            "type": "sprite"
+        },
+        "container/flower_right": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 154.4,
+                "y": -256.4
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "sprite"
+        },
+        "container/day": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "DAY",
+            "align": "center",
+            "position": {
+                "x": -20.7,
+                "y": -217.4
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/day_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "7",
+            "align": "center",
+            "position": {
+                "x": 20,
+                "y": -218.8
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/progress": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "Progreso",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -194.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/progress_bar_base": {
+            "file": "bar_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -6.7,
+                "y": -155.3
+            },
+            "type": "sprite"
+        },
+        "container/progress_bar_base/progress_bar": {
+            "file": "bar_2.png",
+            "image": "TILED",
+            "size": {
+                "width": 278,
+                "height": 18
+            },
+            "position": {
+                "x": -139,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "container/progress_bar_base/number_full": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 26
+            },
+            "text": "335",
+            "align": "center",
+            "position": {
+                "x": 168.5,
+                "y": 0.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/progress_bar_base/number_empty": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 26
+            },
+            "text": "0",
+            "align": "center",
+            "position": {
+                "x": -159,
+                "y": 0.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/progress_bar_base/arrow": {
+            "file": "arrow_bar.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -120.7,
+                "y": -8
+            },
+            "scale": {
+                "x": 1,
+                "y": -1
+            },
+            "type": "sprite"
+        },
+        "container/score_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 242,
+                "height": 47
+            },
+            "position": {
+                "x": 58.6,
+                "y": -93.6
+            },
+            "type": "sprite"
+        },
+        "container/score_container/score_text": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "Puntuación",
+            "align": "center",
+            "position": {
+                "x": -123.6,
+                "y": 1.9
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/score_container/score_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "15",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 5.9
+            },
+            "color": "#00aa00",
+            "type": "text"
+        },
+        "container/played_container1": {
+            "file": "name_container.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -54.1,
+                "y": -2.3
+            },
+            "type": "sprite"
+        },
+        "container/played_container1/played_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "Jugadas:",
+            "align": "center",
+            "position": {
+                "x": -55,
+                "y": 2.5
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/played_container1/played_number1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "5",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 4.2
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/profit_container1": {
+            "file": "name_container.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 146.9,
+                "y": -2.3
+            },
+            "type": "sprite"
+        },
+        "container/profit_container1/profit_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "Beneficio: $",
+            "align": "center",
+            "position": {
+                "x": -53.5,
+                "y": 2.5
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/profit_container1/profit_number1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "5",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 4.2
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/played_container2": {
+            "file": "name_container.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -54.4,
+                "y": 81.3
+            },
+            "type": "sprite"
+        },
+        "container/played_container2/played_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "Jugadas:",
+            "align": "center",
+            "position": {
+                "x": -55,
+                "y": 2.5
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/played_container2/played_number2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "5",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 4.2
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/profit_container2": {
+            "file": "name_container.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 146.1,
+                "y": 81.3
+            },
+            "type": "sprite"
+        },
+        "container/profit_container2/profit_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "Beneficio: $",
+            "align": "center",
+            "position": {
+                "x": -53.5,
+                "y": 2.5
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/profit_container2/profit_number2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 22
+            },
+            "text": "999",
+            "align": "center",
+            "position": {
+                "x": 0.8,
+                "y": 4.2
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/house_bar_base": {
+            "file": "house_bar_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -8,
+                "y": 151.5
+            },
+            "type": "sprite"
+        },
+        "container/house_bar_base/house_bar": {
+            "file": "house_bar_2.png",
+            "image": "TILED",
+            "size": {
+                "width": 290,
+                "height": 21
+            },
+            "position": {
+                "x": -145,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "container/house_bar_base/number_full": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 26
+            },
+            "text": "335",
+            "align": "center",
+            "position": {
+                "x": 169.8,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/house_bar_base/number_empty": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 26
+            },
+            "text": "0",
+            "align": "center",
+            "position": {
+                "x": -160.4,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/house_bar_base/arrow": {
+            "file": "arrow_bar.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -129.4,
+                "y": 21.1
+            },
+            "type": "sprite"
+        },
+        "container/house_bar_base/arrow/houses": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 23
+            },
+            "text": "27",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 22.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/button": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 152.1,
+                "height": 55
+            },
+            "position": {
+                "x": 0.2,
+                "y": 243.6
+            },
+            "type": "button"
+        },
+        "container/button/button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "ACEPTAR",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.6
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/line_1": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 127.3,
+                "height": 5
+            },
+            "position": {
+                "x": -124.7,
+                "y": -219.1
+            },
+            "type": "sprite"
+        },
+        "container/line_2": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 127.3,
+                "height": 5
+            },
+            "position": {
+                "x": 127.1,
+                "y": -219.1
+            },
+            "type": "sprite"
+        },
+        "container/line_3": {
+            "file": "line.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -1,
+                "y": -133.7
+            },
+            "type": "sprite"
+        },
+        "container/line_4": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 385,
+                "height": 5
+            },
+            "position": {
+                "x": -1,
+                "y": -55.8
+            },
+            "type": "sprite"
+        },
+        "container/line_5": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 385,
+                "height": 5
+            },
+            "position": {
+                "x": -1,
+                "y": 22.3
+            },
+            "type": "sprite"
+        },
+        "container/line_6": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 385,
+                "height": 5
+            },
+            "position": {
+                "x": -1,
+                "y": 106.5
+            },
+            "type": "sprite"
+        },
+        "container/line_7": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 385,
+                "height": 5
+            },
+            "position": {
+                "x": -1,
+                "y": 207
+            },
+            "type": "sprite"
+        },
+        "container/tournament": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "Torneos",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -35.4
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/cash": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "Partidas de Efectivo",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 46.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/house_text": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "Casas:",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 129.3
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "player_container",
+                "children": [
+                    {
+                        "name": "player_disabled",
+                        "children": [
+                            {
+                                "name": "title"
+                            },
+                            {
+                                "name": "money"
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_active",
+                        "children": [
+                            {
+                                "name": "title"
+                            },
+                            {
+                                "name": "money"
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "player_container": {
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "container"
+        },
+        "player_container/player_disabled": {
+            "file": "gp_player1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "player_container/player_disabled/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "IGUALAR",
+            "align": "center",
+            "position": {
+                "x": -72.2,
+                "y": -10.1
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#9cdf83",
+            "type": "text"
+        },
+        "player_container/player_disabled/money": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "$333",
+            "align": "center",
+            "position": {
+                "x": -72.2,
+                "y": 13.2
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "text"
+        },
+        "player_container/player_disabled/number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "1",
+            "align": "left",
+            "position": {
+                "x": 54.4,
+                "y": -9.6
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#634128",
+            "type": "text"
+        },
+        "player_container/player_active": {
+            "file": "gp_player2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "player_container/player_active/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "IGUALAR",
+            "align": "center",
+            "position": {
+                "x": -72.2,
+                "y": -10.1
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "text"
+        },
+        "player_container/player_active/money": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "$333",
+            "align": "center",
+            "position": {
+                "x": -72.2,
+                "y": 13.2
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "text"
+        },
+        "player_container/player_active/number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": 54.4,
+                "y": -9.6
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#634128",
+            "type": "text"
+        }
+    }
+}

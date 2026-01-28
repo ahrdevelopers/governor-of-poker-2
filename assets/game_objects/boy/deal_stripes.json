@@ -1,0 +1,161 @@
+{
+    "name": "deal_stripes",
+    "speed": 1,
+    "mode": "loop",
+    "data": {
+        "base/arm_l/hand_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_left_deal_1.png"
+                },
+                {
+                    "frame": 83,
+                    "value": "hand_left_deal_1.png"
+                },
+                {
+                    "frame": 150,
+                    "value": "hand_left_deal_1.png"
+                },
+                {
+                    "frame": 217,
+                    "value": "hand_left_deal_1.png"
+                }
+            ]
+        },
+        "base/arm_l/arm_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_left_deal_1.png"
+                },
+                {
+                    "frame": 83,
+                    "value": "arm_left_deal_1.png"
+                },
+                {
+                    "frame": 150,
+                    "value": "arm_left_deal_1.png"
+                },
+                {
+                    "frame": 217,
+                    "value": "arm_left_deal_1.png"
+                }
+            ]
+        },
+        "base/arm_r/hand_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_left_r.png"
+                },
+                {
+                    "frame": 83,
+                    "value": "hand_right_deal_1.png"
+                },
+                {
+                    "frame": 150,
+                    "value": "hand_right_deal_2.png"
+                },
+                {
+                    "frame": 217,
+                    "value": "hand_left_r.png"
+                }
+            ]
+        },
+        "base/arm_r/arm_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_left_r.png"
+                },
+                {
+                    "frame": 83,
+                    "value": "arm_right_deal_1.png"
+                },
+                {
+                    "frame": 150,
+                    "value": "arm_right_deal_2.png"
+                },
+                {
+                    "frame": 217,
+                    "value": "arm_left_r.png"
+                }
+            ]
+        },
+        "base/hat": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -15.7,
+                        -57
+                    ]
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                }
+            ]
+        },
+        "base/arm_r": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 1
+                }
+            ]
+        },
+        "base/arm_l": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": -18
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -52,
+                        -113
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 1
+                }
+            ]
+        },
+        "base": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        13,
+                        36
+                    ]
+                }
+            ]
+        }
+    }
+}

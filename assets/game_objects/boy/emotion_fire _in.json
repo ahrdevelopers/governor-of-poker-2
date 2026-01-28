@@ -1,0 +1,75 @@
+{
+    "name": "emotion_fire _in",
+    "speed": 1,
+    "mode": "normal",
+    "data": {
+        "emotion_fire": {
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 33,
+                    "value": 1
+                }
+            ],
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "emotion_fire_base.png"
+                },
+                {
+                    "frame": 33,
+                    "value": "emotion_fire_2.png"
+                },
+                {
+                    "frame": 67,
+                    "value": "emotion_fire_3.png"
+                },
+                {
+                    "frame": 100,
+                    "value": "emotion_fire_4.png"
+                },
+                {
+                    "frame": 133,
+                    "value": "emotion_fire_5.png"
+                },
+                {
+                    "frame": 167,
+                    "value": "emotion_fire_6.png"
+                },
+                {
+                    "frame": 200,
+                    "value": "emotion_fire_7.png"
+                },
+                {
+                    "frame": 233,
+                    "value": "emotion_fire_8.png"
+                }
+            ]
+        },
+        "hat_burned": {
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 33,
+                    "value": 1
+                }
+            ],
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hat_burned_base.png"
+                },
+                {
+                    "frame": 17,
+                    "value": "hat_burned.png"
+                }
+            ]
+        }
+    }
+}

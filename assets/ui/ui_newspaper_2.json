@@ -1,0 +1,250 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "newspaper",
+                        "children": [
+                            {
+                                "name": "character",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "newspaper_template"
+                            },
+                            {
+                                "name": "newspaper_title_1"
+                            },
+                            {
+                                "name": "newspaper_title_2"
+                            },
+                            {
+                                "name": "title_1"
+                            },
+                            {
+                                "name": "title_2"
+                            },
+                            {
+                                "name": "title_small"
+                            },
+                            {
+                                "name": "rodeo"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "button_ok",
+                        "children": [
+                            {
+                                "name": "button_text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "type": "container",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "0%"
+                }
+            }
+        },
+        "container/newspaper": {
+            "file": "newspaper_3.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -54
+            },
+            "type": "sprite"
+        },
+        "container/newspaper/character": {
+            "file": "man.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 46.2,
+                "y": -12.3
+            },
+            "type": "sprite"
+        },
+        "container/newspaper/character/hat": {
+            "file": "hat_man_4.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/newspaper/newspaper_template": {
+            "file": "newspaper_amarillo.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 74.2,
+                "y": -16.9
+            },
+            "type": "sprite"
+        },
+        "container/newspaper/newspaper_title_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 35
+            },
+            "text": "TEXAS ",
+            "align": "center",
+            "position": {
+                "x": -67.9,
+                "y": -235.9
+            },
+            "scale": {
+                "x": 1,
+                "y": 1.3
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/newspaper/newspaper_title_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 35
+            },
+            "text": "TODAY",
+            "align": "center",
+            "position": {
+                "x": 91.7,
+                "y": -234.4
+            },
+            "scale": {
+                "x": 1,
+                "y": 1.3
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/newspaper/title_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 38
+            },
+            "text": "Cowboy ",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -164
+            },
+            "scale": {
+                "x": 0.88,
+                "y": 1.3
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/newspaper/title_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 35
+            },
+            "text": "WINS AMARILLO",
+            "align": "center",
+            "position": {
+                "x": 75,
+                "y": -163
+            },
+            "scale": {
+                "x": 0.87,
+                "y": 1.3
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/newspaper/title_small": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 14
+            },
+            "text": "COWBOYS AND INDIANS",
+            "align": "center",
+            "position": {
+                "x": 9.1,
+                "y": 145.6
+            },
+            "scale": {
+                "x": 0.76,
+                "y": 1.4
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/newspaper/rodeo": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 17
+            },
+            "text": "RODEO",
+            "align": "center",
+            "position": {
+                "x": -118.9,
+                "y": 211.4
+            },
+            "scale": {
+                "x": 0.92,
+                "y": 1.09
+            },
+            "color": "#2f2c26",
+            "type": "text"
+        },
+        "container/button_ok": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 177,
+                "height": 66
+            },
+            "position": {
+                "x": -0.9,
+                "y": 225
+            },
+            "type": "button"
+        },
+        "container/button_ok/button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "CONTINUAR",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 2.2
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

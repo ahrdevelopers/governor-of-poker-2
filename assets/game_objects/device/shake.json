@@ -1,0 +1,99 @@
+{
+    "name": "shake",
+    "speed": 0.8,
+    "mode": "loop",
+    "data": {
+        "tablet": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 83,
+                    "value": -5
+                },
+                {
+                    "frame": 167,
+                    "value": 5
+                },
+                {
+                    "frame": 250,
+                    "value": -5
+                },
+                {
+                    "frame": 333,
+                    "value": 5
+                },
+                {
+                    "frame": 417,
+                    "value": -5
+                },
+                {
+                    "frame": 500,
+                    "value": 5
+                },
+                {
+                    "frame": 583,
+                    "value": -5
+                },
+                {
+                    "frame": 667,
+                    "value": 5
+                },
+                {
+                    "frame": 850,
+                    "value": 0
+                },
+                {
+                    "frame": 1833,
+                    "value": 0
+                }
+            ]
+        },
+        "phone": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 83,
+                    "value": -5
+                },
+                {
+                    "frame": 167,
+                    "value": 5
+                },
+                {
+                    "frame": 250,
+                    "value": -5
+                },
+                {
+                    "frame": 333,
+                    "value": 5
+                },
+                {
+                    "frame": 417,
+                    "value": -5
+                },
+                {
+                    "frame": 500,
+                    "value": 5
+                },
+                {
+                    "frame": 583,
+                    "value": -5
+                },
+                {
+                    "frame": 667,
+                    "value": 5
+                },
+                {
+                    "frame": 833,
+                    "value": 0
+                }
+            ]
+        }
+    }
+}

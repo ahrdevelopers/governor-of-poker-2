@@ -1,0 +1,24 @@
+{
+    "hierarchy": {
+        "name": "purple",
+        "children": [
+            {
+                "name": "circle_1"
+            }
+        ],
+        "animations": [
+            "city_mark"
+        ]
+    },
+    "properties": {
+        "circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        }
+    }
+}

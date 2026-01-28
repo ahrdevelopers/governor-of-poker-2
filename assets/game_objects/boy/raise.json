@@ -1,0 +1,280 @@
+{
+    "name": "raise",
+    "speed": 1.5,
+    "mode": "normal",
+    "data": {
+        "base/arm_l/hand_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_left.png"
+                },
+                {
+                    "frame": 67,
+                    "value": "hand_left_raise_1.png"
+                },
+                {
+                    "frame": 133,
+                    "value": "hand_left_raise_2.png"
+                },
+                {
+                    "frame": 200,
+                    "value": "hand_left_raise_3.png"
+                },
+                {
+                    "frame": 283,
+                    "value": "hand_left_raise_4.png"
+                },
+                {
+                    "frame": 367,
+                    "value": "hand_left_raise_5.png"
+                },
+                {
+                    "frame": 450,
+                    "value": "hand_left_raise_6.png"
+                },
+                {
+                    "frame": 567,
+                    "value": "hand_left_raise_7.png"
+                },
+                {
+                    "frame": 583,
+                    "value": "hand_left.png"
+                }
+            ]
+        },
+        "base/arm_l/arm_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_left.png"
+                },
+                {
+                    "frame": 67,
+                    "value": "arm_left_raise_1.png"
+                },
+                {
+                    "frame": 133,
+                    "value": "arm_left_raise_2.png"
+                },
+                {
+                    "frame": 200,
+                    "value": "arm_left_raise_3.png"
+                },
+                {
+                    "frame": 283,
+                    "value": "arm_left_raise_4.png"
+                },
+                {
+                    "frame": 367,
+                    "value": "arm_left_raise_5.png"
+                },
+                {
+                    "frame": 450,
+                    "value": "arm_left_raise_6.png"
+                },
+                {
+                    "frame": 567,
+                    "value": "arm_left_raise_7.png"
+                },
+                {
+                    "frame": 583,
+                    "value": "arm_left.png"
+                }
+            ]
+        },
+        "base/arm_r/hand_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_right.png"
+                }
+            ]
+        },
+        "base/arm_r/arm_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_right.png"
+                }
+            ]
+        },
+        "base/arm_r": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 167,
+                    "value": 0
+                },
+                {
+                    "frame": 200,
+                    "value": -20
+                },
+                {
+                    "frame": 267,
+                    "value": -35
+                },
+                {
+                    "frame": 500,
+                    "value": -35
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                },
+                {
+                    "frame": 167,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                },
+                {
+                    "frame": 200,
+                    "value": [
+                        -38,
+                        -98
+                    ]
+                },
+                {
+                    "frame": 267,
+                    "value": [
+                        -56,
+                        -98
+                    ]
+                },
+                {
+                    "frame": 500,
+                    "value": [
+                        -56,
+                        -98
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": -1
+                }
+            ]
+        },
+        "base/arm_l": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 167,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 517,
+                    "value": -25
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                },
+                {
+                    "frame": 167,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                },
+                {
+                    "frame": 517,
+                    "value": [
+                        -9,
+                        -106
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": -1
+                }
+            ]
+        },
+        "base": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        13,
+                        36
+                    ]
+                },
+                {
+                    "frame": 200,
+                    "value": [
+                        13,
+                        36
+                    ]
+                },
+                {
+                    "frame": 367,
+                    "value": [
+                        13,
+                        6
+                    ]
+                },
+                {
+                    "frame": 483,
+                    "value": [
+                        13,
+                        -4
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        13,
+                        36
+                    ]
+                }
+            ]
+        }
+    }
+}

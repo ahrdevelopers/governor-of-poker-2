@@ -1,0 +1,156 @@
+{"frames": [
+
+{
+	"filename": "american.png",
+	"frame": {"x":2,"y":82,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "brazilian.png",
+	"frame": {"x":186,"y":68,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "chinese.png",
+	"frame": {"x":278,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "dutch.png",
+	"frame": {"x":300,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "english.png",
+	"frame": {"x":392,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "flagborder_inactive.png",
+	"frame": {"x":160,"y":2,"w":116,"h":64},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":64},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "flagborder_select.png",
+	"frame": {"x":45,"y":2,"w":113,"h":67},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":113,"h":67},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "french.png",
+	"frame": {"x":414,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "german.png",
+	"frame": {"x":506,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "indonesian.png",
+	"frame": {"x":528,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "italian.png",
+	"frame": {"x":620,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "japanese.png",
+	"frame": {"x":642,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "malaysian.png",
+	"frame": {"x":734,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "orange01.png",
+	"frame": {"x":2,"y":2,"w":41,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":78},
+	"sourceSize": {"w":41,"h":78}
+},
+{
+	"filename": "russian.png",
+	"frame": {"x":756,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "spanish.png",
+	"frame": {"x":848,"y":2,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "thai.png",
+	"frame": {"x":870,"y":64,"w":112,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":112,"h":60},
+	"sourceSize": {"w":116,"h":67}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":116,"y":71,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_languaje.png",
+	"format": "RGBA8888",
+	"size": {"w":984,"h":144},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:144e4743128c2112a450fe91df76ec6b:378b678cc5e07c8011b6b27dafcdcf00:e103a5378f5b174965700f9c8d3e5bd9$"
+}
+}

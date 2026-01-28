@@ -1,0 +1,262 @@
+{
+    "hierarchy": {
+        "name": "boy",
+        "children": [
+            {
+                "name": "base",
+                "children": [
+                    {
+                        "name": "arm_l",
+                        "children": [
+                            {
+                                "name": "hand_base_l"
+                            },
+                            {
+                                "name": "arm_base_l"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "arm_r",
+                        "children": [
+                            {
+                                "name": "hand_base_r"
+                            },
+                            {
+                                "name": "arm_base_r"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "emotion_steamy",
+                        "children": [
+                            {
+                                "name": "emotion_steamy_base_r",
+                                "children": [
+                                    {
+                                        "name": "emotion_steamy"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "emotion_steamy_base_l",
+                                "children": [
+                                    {
+                                        "name": "emotion_steamy"
+                                    }
+                                ]
+                            }
+                        ],
+                        "animations": [
+                            "emotion_steamy"
+                        ]
+                    },
+                    {
+                        "name": "hat",
+                        "children": [
+                            {
+                                "name": "emotion_fire_base",
+                                "children": [
+                                    {
+                                        "name": "hat_burned"
+                                    },
+                                    {
+                                        "name": "emotion_fire"
+                                    }
+                                ],
+                                "animations": [
+                                    "emotion_fire_loop",
+                                    "emotion_fire _in",
+                                    "emotion_fire_out"
+                                ]
+                            }
+                        ],
+                        "animations": [
+                            "hat_right",
+                            "hat_left",
+                            "hat_front",
+                            "hat_back",
+                            "hat_left_2",
+                            "hat_right_2",
+                            "hat_left_3",
+                            "hat_right_3"
+                        ]
+                    }
+                ],
+                "animations": [
+                    "body_left",
+                    "body_right",
+                    "body_front",
+                    "body_back"
+                ]
+            }
+        ],
+        "animations": [
+            "check",
+            "collect_stripes",
+            "deal_left",
+            "deal_right",
+            "deal_stripes",
+            "fold",
+            "raise",
+            "stripes_receives_cards",
+            "tap_in",
+            "win",
+            "tap_loop"
+        ]
+    },
+    "properties": {
+        "base": {
+            "position": {
+                "x": 13,
+                "y": 36
+            },
+            "type": "container"
+        },
+        "base/arm_l": {
+            "position": {
+                "x": -6.4,
+                "y": -120
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "container"
+        },
+        "base/arm_l/hand_base_l": {
+            "file": "hand_left.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "base/arm_l/arm_base_l": {
+            "file": "arm_left.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "base/arm_r": {
+            "position": {
+                "x": -6.4,
+                "y": -120
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "container"
+        },
+        "base/arm_r/hand_base_r": {
+            "file": "hand_right.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "base/arm_r/arm_base_r": {
+            "file": "arm_right.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "base/emotion_steamy": {
+            "position": {
+                "x": -57.2,
+                "y": -39
+            },
+            "type": "container"
+        },
+        "base/emotion_steamy/emotion_steamy_base_r": {
+            "position": {
+                "x": 98.8,
+                "y": 0
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "container"
+        },
+        "base/emotion_steamy/emotion_steamy_base_r/emotion_steamy": {
+            "file": "emotion_fire_base.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -0.1,
+                "y": 0
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "base/emotion_steamy/emotion_steamy_base_l": {
+            "position": {
+                "x": -5.5,
+                "y": 0
+            },
+            "type": "container"
+        },
+        "base/emotion_steamy/emotion_steamy_base_l/emotion_steamy": {
+            "file": "emotion_steamy_base.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -0.1,
+                "y": 0
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "base/hat": {
+            "file": "hat_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -15.7,
+                "y": -57
+            },
+            "type": "sprite"
+        },
+        "base/hat/emotion_fire_base": {
+            "position": {
+                "x": -1,
+                "y": 21.8
+            },
+            "type": "container"
+        },
+        "base/hat/emotion_fire_base/hat_burned": {
+            "file": "hat_burned_base.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 8.5
+            },
+            "alpha": 0,
+            "type": "sprite"
+        },
+        "base/hat/emotion_fire_base/emotion_fire": {
+            "file": "emotion_fire_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": -22
+            },
+            "alpha": 0,
+            "type": "sprite"
+        }
+    }
+}

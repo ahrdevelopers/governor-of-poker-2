@@ -1,0 +1,140 @@
+{"frames": [
+
+{
+	"filename": "button_blue.png",
+	"frame": {"x":1697,"y":160,"w":137,"h":125},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":125},
+	"sourceSize": {"w":137,"h":125}
+},
+{
+	"filename": "button_orange.png",
+	"frame": {"x":1697,"y":287,"w":137,"h":125},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":125},
+	"sourceSize": {"w":137,"h":125}
+},
+{
+	"filename": "button_txt_multiplayer.png",
+	"frame": {"x":953,"y":609,"w":256,"h":55},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":55},
+	"sourceSize": {"w":256,"h":55}
+},
+{
+	"filename": "button_txt_singleplayer.png",
+	"frame": {"x":1013,"y":552,"w":280,"h":55},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":280,"h":55},
+	"sourceSize": {"w":280,"h":55}
+},
+{
+	"filename": "cards.png",
+	"frame": {"x":1088,"y":321,"w":175,"h":142},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":175,"h":142},
+	"sourceSize": {"w":175,"h":142}
+},
+{
+	"filename": "gold.png",
+	"frame": {"x":1088,"y":126,"w":223,"h":193},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":223,"h":193},
+	"sourceSize": {"w":223,"h":193}
+},
+{
+	"filename": "green.png",
+	"frame": {"x":1682,"y":474,"w":156,"h":156},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":156,"h":156},
+	"sourceSize": {"w":156,"h":156}
+},
+{
+	"filename": "icon_back.png",
+	"frame": {"x":953,"y":540,"w":58,"h":37},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":37},
+	"sourceSize": {"w":58,"h":37}
+},
+{
+	"filename": "logo_gop.png",
+	"frame": {"x":671,"y":2,"w":642,"h":122},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":642,"h":122},
+	"sourceSize": {"w":642,"h":122}
+},
+{
+	"filename": "txt_offline_poker.png",
+	"frame": {"x":671,"y":540,"w":280,"h":100},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":280,"h":100},
+	"sourceSize": {"w":280,"h":100}
+},
+{
+	"filename": "txt_play_poker.png",
+	"frame": {"x":1295,"y":552,"w":263,"h":98},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":263,"h":98},
+	"sourceSize": {"w":263,"h":98}
+},
+{
+	"filename": "txt_the_biggest_poker.png",
+	"frame": {"x":1088,"y":474,"w":592,"h":76},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":592,"h":76},
+	"sourceSize": {"w":592,"h":76}
+},
+{
+	"filename": "upsel_beams.png",
+	"frame": {"x":2,"y":2,"w":667,"h":666},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":667,"h":666},
+	"sourceSize": {"w":667,"h":667}
+},
+{
+	"filename": "upsell_cowboy.png",
+	"frame": {"x":671,"y":126,"w":415,"h":412},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":415,"h":412},
+	"sourceSize": {"w":415,"h":412}
+},
+{
+	"filename": "upsell_cowgirl.png",
+	"frame": {"x":1315,"y":2,"w":380,"h":470},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":380,"h":470},
+	"sourceSize": {"w":380,"h":470}
+},
+{
+	"filename": "yellow.png",
+	"frame": {"x":1697,"y":2,"w":156,"h":156},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":156,"h":156},
+	"sourceSize": {"w":156,"h":156}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "interface.png",
+	"format": "RGBA8888",
+	"size": {"w":1855,"h":670},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:303e5dfeccdebbf66be98389fdd0bb58:72a7a7c7509ca5e588eea7b60f3299bc:537f0cea0960b73bc0729089dd5becb4$"
+}
+}

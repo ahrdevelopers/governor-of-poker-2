@@ -1,0 +1,173 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "description"
+                    },
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "exit"
+                    },
+                    {
+                        "name": "yes",
+                        "children": [
+                            {
+                                "name": "text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "no",
+                        "children": [
+                            {
+                                "name": "text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 514,
+                "height": 238
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "container/description": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "¿Necesitas aprender a jugar al poquer?",
+            "align": "left",
+            "color": "#624029",
+            "type": "text",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": -92
+                }
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MENU",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -90
+            },
+            "type": "text"
+        },
+        "container/exit": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 226,
+                "y": -90
+            },
+            "type": "button"
+        },
+        "container/yes": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 163.4,
+                "height": 70.8
+            },
+            "position": {
+                "x": -95.4,
+                "y": 112.65
+            },
+            "type": "button"
+        },
+        "container/yes/text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Yes",
+            "align": "center",
+            "position": {
+                "x": 0.5,
+                "y": -1.1
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/no": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 163.4,
+                "height": 70.8
+            },
+            "position": {
+                "x": 99.1,
+                "y": 112.65
+            },
+            "type": "button"
+        },
+        "container/no/text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "No",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.2
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

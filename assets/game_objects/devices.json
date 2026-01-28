@@ -1,0 +1,36 @@
+{
+    "hierarchy": {
+        "name": "devices",
+        "children": [
+            {
+                "name": "tablet"
+            },
+            {
+                "name": "phone"
+            }
+        ],
+        "animations": [
+            "shake"
+        ]
+    },
+    "properties": {
+        "tablet": {
+            "file": "upsell_device_tablet.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 23,
+                "y": -2
+            },
+            "type": "sprite"
+        },
+        "phone": {
+            "file": "upsell_device_phone.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -51.7,
+                "y": 27.6
+            },
+            "type": "sprite"
+        }
+    }
+}

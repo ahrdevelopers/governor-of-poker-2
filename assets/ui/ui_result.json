@@ -1,0 +1,2062 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "yellow_result"
+                    },
+                    {
+                        "name": "icon_lasthandresults"
+                    },
+                    {
+                        "name": "exit"
+                    },
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "card_1"
+                    },
+                    {
+                        "name": "card_2"
+                    },
+                    {
+                        "name": "card_3"
+                    },
+                    {
+                        "name": "card_4"
+                    },
+                    {
+                        "name": "card_5"
+                    },
+                    {
+                        "name": "text_1"
+                    },
+                    {
+                        "name": "player_1",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_2",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_3",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_4",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_5",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    },
+                                    {
+                                        "name": "hat"
+                                    },
+                                    {
+                                        "name": "chips_container",
+                                        "children": [
+                                            {
+                                                "name": "chips_number"
+                                            },
+                                            {
+                                                "name": "chips_icon"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "title"
+                                    },
+                                    {
+                                        "name": "place"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 849,
+                "height": 564
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "9%"
+                }
+            }
+        },
+        "container/yellow_result": {
+            "file": "yellow_result.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 843.1,
+                "height": 89
+            },
+            "position": {
+                "x": 0,
+                "y": -185.5
+            },
+            "type": "sprite"
+        },
+        "container/icon_lasthandresults": {
+            "file": "icon_lasthandresults.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -385.8,
+                "y": -252.3
+            },
+            "type": "sprite"
+        },
+        "container/exit": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 394.7,
+                "y": -254.7
+            },
+            "type": "button"
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "ÚLTIMO RESULTADO",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -250.8
+            },
+            "type": "text"
+        },
+        "container/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -187.5
+            },
+            "type": "sprite"
+        },
+        "container/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -187.5
+            },
+            "type": "sprite"
+        },
+        "container/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -122,
+                "y": -187.5
+            },
+            "type": "sprite"
+        },
+        "container/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -187.5
+            },
+            "type": "sprite"
+        },
+        "container/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -187.5
+            },
+            "type": "sprite"
+        },
+        "container/text_1": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "EN LA MESA",
+            "align": "center",
+            "position": {
+                "x": 6,
+                "y": -185.5
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1": {
+            "position": {
+                "x": -0.1,
+                "y": -104.9
+            },
+            "type": "container"
+        },
+        "container/player_1/normal": {
+            "file": "result_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "alpha": 0.35,
+            "type": "sprite"
+        },
+        "container/player_1/normal/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/select": {
+            "file": "result_2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "type": "text"
+        },
+        "container/player_1/select/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "type": "text"
+        },
+        "container/player_1/select/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "type": "text"
+        },
+        "container/player_2": {
+            "position": {
+                "x": -0.1,
+                "y": -33.8
+            },
+            "type": "container"
+        },
+        "container/player_2/normal": {
+            "file": "result_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/select": {
+            "file": "result_2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "type": "text"
+        },
+        "container/player_2/select/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "type": "text"
+        },
+        "container/player_2/select/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "type": "text"
+        },
+        "container/player_3": {
+            "position": {
+                "x": -0.1,
+                "y": 37.2
+            },
+            "type": "container"
+        },
+        "container/player_3/normal": {
+            "file": "result_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/select": {
+            "file": "result_2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "type": "text"
+        },
+        "container/player_3/select/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "type": "text"
+        },
+        "container/player_3/select/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "left",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "type": "text"
+        },
+        "container/player_4": {
+            "position": {
+                "x": -0.1,
+                "y": 108.3
+            },
+            "type": "container"
+        },
+        "container/player_4/normal": {
+            "file": "result_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/select": {
+            "file": "result_2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "type": "text"
+        },
+        "container/player_4/select/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "type": "text"
+        },
+        "container/player_4/select/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "type": "text"
+        },
+        "container/player_5": {
+            "position": {
+                "x": 0,
+                "y": 179.5
+            },
+            "type": "container"
+        },
+        "container/player_5/normal": {
+            "file": "result_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/select": {
+            "file": "result_2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 842.97,
+                "height": 71
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/card_1": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -216,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/card_2": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -169,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/card_3": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -121,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/card_4": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -75,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/card_5": {
+            "file": "clubs_2.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -27,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -321.5,
+                "y": -3.5
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/chips_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 178.1,
+                "height": 36.9
+            },
+            "position": {
+                "x": 289.1,
+                "y": -0.6
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/chips_container/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "234",
+            "align": "center",
+            "position": {
+                "x": 34.5,
+                "y": 2
+            },
+            "type": "text"
+        },
+        "container/player_5/select/chips_container/chips_icon": {
+            "file": "freechips_icon.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 83.3,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "Doble pareja",
+            "align": "center",
+            "position": {
+                "x": 90,
+                "y": 0
+            },
+            "type": "text"
+        },
+        "container/player_5/select/place": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -383,
+                "y": -2
+            },
+            "type": "text"
+        }
+    }
+}

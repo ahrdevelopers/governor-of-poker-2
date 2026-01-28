@@ -1,0 +1,160 @@
+{
+    "name": "check",
+    "speed": 1,
+    "mode": "normal",
+    "data": {
+        "base/arm_r": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 1
+                }
+            ]
+        },
+        "base/arm_r/hand_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_left_r.png"
+                },
+                {
+                    "frame": 50,
+                    "value": "hand_right_check_1.png"
+                },
+                {
+                    "frame": 117,
+                    "value": "hand_right_check_2.png"
+                },
+                {
+                    "frame": 183,
+                    "value": "hand_right_check_3.png"
+                },
+                {
+                    "frame": 250,
+                    "value": "hand_right_check_4.png"
+                },
+                {
+                    "frame": 317,
+                    "value": "hand_right_check_5.png"
+                },
+                {
+                    "frame": 383,
+                    "value": "hand_right_check_6.png"
+                },
+                {
+                    "frame": 450,
+                    "value": "hand_right_check_7.png"
+                },
+                {
+                    "frame": 500,
+                    "value": "hand_left_r.png"
+                }
+            ]
+        },
+        "base/arm_r/arm_base_r": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_left_r.png"
+                },
+                {
+                    "frame": 50,
+                    "value": "arm_right_check_1.png"
+                },
+                {
+                    "frame": 117,
+                    "value": "arm_right_check_2.png"
+                },
+                {
+                    "frame": 183,
+                    "value": "arm_right_check_3.png"
+                },
+                {
+                    "frame": 250,
+                    "value": "arm_right_check_4.png"
+                },
+                {
+                    "frame": 317,
+                    "value": "arm_right_check_5.png"
+                },
+                {
+                    "frame": 383,
+                    "value": "arm_right_check_6.png"
+                },
+                {
+                    "frame": 450,
+                    "value": "arm_right_check_7.png"
+                },
+                {
+                    "frame": 500,
+                    "value": "arm_left_r.png"
+                }
+            ]
+        },
+        "base/arm_l/hand_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "hand_right.png"
+                }
+            ]
+        },
+        "base/arm_l/arm_base_l": {
+            "frameName": [
+                {
+                    "frame": 0,
+                    "value": "arm_right.png"
+                }
+            ]
+        },
+        "base/arm_l": {
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                }
+            ],
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -6.4,
+                        -120
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": -1
+                }
+            ]
+        },
+        "base": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        13,
+                        36
+                    ]
+                }
+            ]
+        }
+    }
+}

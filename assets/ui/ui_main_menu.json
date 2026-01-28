@@ -1,0 +1,261 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "demo"
+            },
+            {
+                "name": "line_base",
+                "children": [
+                    {
+                        "name": "player"
+                    },
+                    {
+                        "name": "menu"
+                    },
+                    {
+                        "name": "options"
+                    },
+                    {
+                        "name": "facebook"
+                    }
+                ]
+            },
+            {
+                "name": "logo"
+            },
+            {
+                "name": "character"
+            },
+            {
+                "name": "lite_text"
+            },
+            {
+                "name": "play_button",
+                "children": [
+                    {
+                        "name": "play_text"
+                    }
+                ]
+            },
+            {
+                "name": "chip"
+            },
+            {
+                "name": "devices"
+            },
+            {
+                "name": "mobile_button",
+                "children": [
+                    {
+                        "name": "mobile_text"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "demo": {
+            "file": "demo_logo2.png",
+            "image": "SIMPLE",
+            "anchor": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_LEFT"
+            }
+        },
+        "line_base": {
+            "file": "back_line.png",
+            "image": "TILED",
+            "size": {
+                "width": 1280.7,
+                "height": 101
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_CENTER"
+            }
+        },
+        "line_base/player": {
+            "file": "mm_profile.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -167,
+                "y": 5
+            },
+            "type": "button"
+        },
+        "line_base/menu": {
+            "file": "mm_menu.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 7.8,
+                "y": 4.4
+            },
+            "type": "button"
+        },
+        "line_base/options": {
+            "file": "mm_settings.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 181,
+                "y": 3
+            },
+            "type": "button"
+        },
+        "line_base/facebook": {
+            "file": "button_facebook.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 355,
+                "y": 4.8
+            },
+            "type": "button"
+        },
+        "logo": {
+            "file": "mm_logo.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "character": {
+            "file": "mm_character.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_LEFT",
+                "offset": {
+                    "x": "-3%",
+                    "y": "0%"
+                }
+            }
+        },
+        "lite_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 75
+            },
+            "text": "LITE",
+            "align": "center",
+            "stroke": "#b42f01",
+            "strokeThickness": 4,
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": 50
+                }
+            },
+            "type": "text"
+        },
+        "play_button": {
+            "file": "mm_play.png",
+            "image": "SIMPLE",
+            "transitionMode": "image",
+            "transition": {
+                "normal": "mm_play.png",
+                "pressed": "mm_play2.png",
+                "hover": "mm_play.png"
+            },
+            "type": "button",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": "-20%"
+                }
+            }
+        },
+        "play_button/play_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 75
+            },
+            "text": "PLAY",
+            "align": "center",
+            "stroke": "#b42f01",
+            "strokeThickness": 4,
+            "position": {
+                "x": -25,
+                "y": -4.8
+            },
+            "type": "text"
+        },
+        "chip": {
+            "file": "mm_ficha.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_RIGHT",
+                "offset": {
+                    "x": "-4%",
+                    "y": "-7%"
+                }
+            }
+        },
+        "devices": {
+            "type": "container",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-13%",
+                    "y": "-16%"
+                }
+            }
+        },
+        "mobile_button": {
+            "file": "button_small.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 34,
+                "bottom": 43,
+                "left": 40,
+                "right": 41
+            },
+            "size": {
+                "width": 164.6,
+                "height": 77.8
+            },
+            "type": "button",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-7%",
+                    "y": "-22%"
+                }
+            }
+        },
+        "mobile_button/mobile_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MOBILE",
+            "align": "center",
+            "stroke": "#b42f01",
+            "strokeThickness": 4,
+            "position": {
+                "x": 0,
+                "y": -1.5
+            },
+            "type": "text"
+        }
+    }
+}

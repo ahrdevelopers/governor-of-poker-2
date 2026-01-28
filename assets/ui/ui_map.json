@@ -1,0 +1,275 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "close_map"
+            },
+            {
+                "name": "base_city",
+                "children": [
+                    {
+                        "name": "reputation_base",
+                        "children": [
+                            {
+                                "name": "reputation_bar"
+                            },
+                            {
+                                "name": "reputation"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "chips",
+                        "children": [
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "icon"
+                    }
+                ]
+            },
+            {
+                "name": "menu_container",
+                "children": [
+                    {
+                        "name": "menu_1"
+                    },
+                    {
+                        "name": "menu_2"
+                    },
+                    {
+                        "name": "menu_3"
+                    }
+                ]
+            },
+            {
+                "name": "menu_button",
+                "children": [
+                    {
+                        "name": "menu_text"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "close_map": {
+            "file": "close_map.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-5%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "base_city": {
+            "file": "c_bar_base.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 1279.5,
+                "height": 96.8
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": 0.3,
+                    "y": null
+                }
+            }
+        },
+        "base_city/reputation_base": {
+            "file": "c_bar1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -235,
+                "y": 16.8
+            },
+            "type": "sprite"
+        },
+        "base_city/reputation_base/reputation_bar": {
+            "file": "c_bar2.png",
+            "image": "TILED",
+            "size": {
+                "width": 194,
+                "height": 42
+            },
+            "position": {
+                "x": -97,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "base_city/reputation_base/reputation": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 25
+            },
+            "text": "REPUTACIÓN",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 2.1
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "base_city/chips": {
+            "file": "c_container_1.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 6,
+                "bottom": 6,
+                "left": 20,
+                "right": 20
+            },
+            "size": {
+                "width": 175.5,
+                "height": 43
+            },
+            "position": {
+                "x": 238.4,
+                "y": 16.8
+            },
+            "type": "sprite"
+        },
+        "base_city/chips/number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "87",
+            "align": "center",
+            "position": {
+                "x": 67.8,
+                "y": 1.7
+            },
+            "anchor": {
+                "x": 1,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "base_city/icon": {
+            "file": "c_bet.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 159.5,
+                "y": 16.8
+            },
+            "type": "sprite"
+        },
+        "menu_container": {
+            "file": "back_line.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 258,
+                "height": 288
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_LEFT",
+                "offset": {
+                    "x": 268,
+                    "y": 0
+                }
+            }
+        },
+        "menu_container/menu_1": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "TEXT1\n",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -47.3
+            },
+            "type": "text"
+        },
+        "menu_container/menu_2": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "TEXT2\n",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 18.7
+            },
+            "type": "text"
+        },
+        "menu_container/menu_3": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "TEXT3\n",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 79.7
+            },
+            "type": "text"
+        },
+        "menu_button": {
+            "file": "gp_menu_button.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_LEFT",
+                "offset": {
+                    "x": "-6%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "menu_button/menu_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "MENÚ",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 2.4
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

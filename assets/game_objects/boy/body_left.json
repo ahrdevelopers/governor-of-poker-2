@@ -1,0 +1,53 @@
+{
+    "name": "body_left",
+    "speed": 1,
+    "mode": "normal",
+    "data": {
+        "__this__": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        13,
+                        36
+                    ]
+                },
+                {
+                    "frame": 133,
+                    "value": [
+                        9,
+                        36
+                    ]
+                },
+                {
+                    "frame": 517,
+                    "value": [
+                        7,
+                        36
+                    ]
+                },
+                {
+                    "frame": 7017,
+                    "value": [
+                        7,
+                        36
+                    ]
+                },
+                {
+                    "frame": 7317,
+                    "value": [
+                        9,
+                        36
+                    ]
+                },
+                {
+                    "frame": 7833,
+                    "value": [
+                        13,
+                        36
+                    ]
+                }
+            ]
+        }
+    }
+}

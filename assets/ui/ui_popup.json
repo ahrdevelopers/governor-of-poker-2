@@ -1,0 +1,139 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "description"
+                    },
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "exit"
+                    },
+                    {
+                        "name": "yes",
+                        "children": [
+                            {
+                                "name": "text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 514.1,
+                "height": 215.9
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "container/description": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "¿Necesitas aprender a jugar al poquer?",
+            "align": "left",
+            "position": {
+                "x": -1.3,
+                "y": -32.9
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MENU",
+            "align": "center",
+            "type": "text",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": "-2%"
+                }
+            }
+        },
+        "container/exit": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-5%",
+                    "y": "-8%"
+                }
+            }
+        },
+        "container/yes": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 163.4,
+                "height": 70.8
+            },
+            "position": {
+                "x": 1.8,
+                "y": 100.7
+            },
+            "type": "button"
+        },
+        "container/yes/text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Sí",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -1.3
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

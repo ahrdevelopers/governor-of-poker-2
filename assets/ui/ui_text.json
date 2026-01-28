@@ -1,0 +1,157 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "yellow_container",
+                "children": [
+                    {
+                        "name": "arrow_right"
+                    },
+                    {
+                        "name": "arrow_down"
+                    },
+                    {
+                        "name": "description"
+                    },
+                    {
+                        "name": "button_center",
+                        "children": [
+                            {
+                                "name": "text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "arrow_left"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "yellow_container": {
+            "file": "text_container2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 6,
+                "bottom": 6,
+                "left": 7,
+                "right": 6
+            },
+            "size": {
+                "width": 416,
+                "height": 137
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "yellow_container/arrow_right": {
+            "file": "Right-Arrow.png",
+            "image": "SIMPLE",
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "RIGHT_CENTER",
+                "offset": {
+                    "x": 14.1,
+                    "y": 0
+                }
+            }
+        },
+        "yellow_container/arrow_down": {
+            "file": "Down-Arrow.png",
+            "image": "SIMPLE",
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": 14.5
+                }
+            }
+        },
+        "yellow_container/description": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 24
+            },
+            "text": "description",
+            "align": "center",
+            "color": "#624029",
+            "type": "text",
+            "alignment": {
+                "type": "CENTER"
+            }
+        },
+        "yellow_container/button_center": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 131.6,
+                "height": 60.1
+            },
+            "type": "button",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": 28.75
+                }
+            }
+        },
+        "yellow_container/button_center/text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "PLAY",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -0.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "yellow_container/arrow_left": {
+            "file": "Left-Arrow.png",
+            "image": "SIMPLE",
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "LEFT_CENTER",
+                "offset": {
+                    "x": 14.9,
+                    "y": 0
+                }
+            }
+        }
+    }
+}

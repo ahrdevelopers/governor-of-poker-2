@@ -1,0 +1,316 @@
+{"frames": [
+
+{
+	"filename": "Down-Arrow.png",
+	"frame": {"x":574,"y":152,"w":25,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":25,"h":29},
+	"sourceSize": {"w":29,"h":29}
+},
+{
+	"filename": "Left-Arrow.png",
+	"frame": {"x":740,"y":66,"w":29,"h":25},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":29,"h":25},
+	"sourceSize": {"w":29,"h":29}
+},
+{
+	"filename": "Right-Arrow.png",
+	"frame": {"x":740,"y":93,"w":29,"h":25},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":29,"h":25},
+	"sourceSize": {"w":29,"h":29}
+},
+{
+	"filename": "TUT-ARROW.png",
+	"frame": {"x":707,"y":66,"w":29,"h":26},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":29,"h":26},
+	"sourceSize": {"w":29,"h":26}
+},
+{
+	"filename": "Up-Arrow.png",
+	"frame": {"x":714,"y":126,"w":25,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":25,"h":29},
+	"sourceSize": {"w":29,"h":29}
+},
+{
+	"filename": "blue_button.png",
+	"frame": {"x":534,"y":191,"w":66,"h":58},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":58},
+	"sourceSize": {"w":66,"h":58}
+},
+{
+	"filename": "button_man_normal.png",
+	"frame": {"x":2,"y":121,"w":145,"h":120},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":145,"h":120},
+	"sourceSize": {"w":145,"h":120}
+},
+{
+	"filename": "button_woman_normal.png",
+	"frame": {"x":157,"y":2,"w":142,"h":123},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":142,"h":123},
+	"sourceSize": {"w":142,"h":123}
+},
+{
+	"filename": "close_map.png",
+	"frame": {"x":707,"y":2,"w":62,"h":62},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":62,"h":62},
+	"sourceSize": {"w":62,"h":62}
+},
+{
+	"filename": "disabled_button.png",
+	"frame": {"x":601,"y":102,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+},
+{
+	"filename": "exit.png",
+	"frame": {"x":714,"y":157,"w":25,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":20},
+	"sourceSize": {"w":25,"h":20}
+},
+{
+	"filename": "flag_american.png",
+	"frame": {"x":301,"y":55,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_brazilian.png",
+	"frame": {"x":149,"y":127,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_chinese.png",
+	"frame": {"x":149,"y":177,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_dutch.png",
+	"frame": {"x":407,"y":6,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_english.png",
+	"frame": {"x":507,"y":2,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_french.png",
+	"frame": {"x":607,"y":2,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_german.png",
+	"frame": {"x":401,"y":56,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_indonesian.png",
+	"frame": {"x":301,"y":105,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_italian.png",
+	"frame": {"x":401,"y":106,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_japanese.png",
+	"frame": {"x":292,"y":155,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_malaysian.png",
+	"frame": {"x":392,"y":156,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_portugese.png",
+	"frame": {"x":292,"y":205,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_russian.png",
+	"frame": {"x":392,"y":206,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_spanish.png",
+	"frame": {"x":507,"y":52,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_thai.png",
+	"frame": {"x":607,"y":52,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "flag_turkish.png",
+	"frame": {"x":501,"y":102,"w":98,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":48},
+	"sourceSize": {"w":98,"h":48}
+},
+{
+	"filename": "freechips_icon.png",
+	"frame": {"x":534,"y":152,"w":38,"h":37},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":37},
+	"sourceSize": {"w":38,"h":37}
+},
+{
+	"filename": "line_container.png",
+	"frame": {"x":301,"y":2,"w":195,"h":2},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":195,"h":2},
+	"sourceSize": {"w":195,"h":2}
+},
+{
+	"filename": "maptip.png",
+	"frame": {"x":2,"y":2,"w":153,"h":117},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":153,"h":117},
+	"sourceSize": {"w":153,"h":117}
+},
+{
+	"filename": "name_container.png",
+	"frame": {"x":301,"y":6,"w":104,"h":47},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":47},
+	"sourceSize": {"w":104,"h":47}
+},
+{
+	"filename": "orange01.png",
+	"frame": {"x":671,"y":102,"w":41,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":78},
+	"sourceSize": {"w":41,"h":78}
+},
+{
+	"filename": "text_container2.png",
+	"frame": {"x":714,"y":94,"w":24,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":30},
+	"sourceSize": {"w":24,"h":30}
+},
+{
+	"filename": "tutorial_container.png",
+	"frame": {"x":492,"y":156,"w":40,"h":80},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":40,"h":80},
+	"sourceSize": {"w":40,"h":80}
+},
+{
+	"filename": "white_button.png",
+	"frame": {"x":602,"y":170,"w":66,"h":58},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":58},
+	"sourceSize": {"w":66,"h":58}
+},
+{
+	"filename": "white_equis.png",
+	"frame": {"x":602,"y":230,"w":25,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":20},
+	"sourceSize": {"w":25,"h":20}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":670,"y":182,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+},
+{
+	"filename": "yellow_container.png",
+	"frame": {"x":249,"y":127,"w":41,"h":85},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":85},
+	"sourceSize": {"w":41,"h":85}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_popup.png",
+	"format": "RGBA8888",
+	"size": {"w":771,"h":256},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:47eb1229f8c97982d88a59193b13854f:c691ba295e0c43304cb7af2e1c88937f:504f5713121730d557ce03ea575bdcd2$"
+}
+}

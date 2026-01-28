@@ -1,0 +1,204 @@
+{"frames": [
+
+{
+	"filename": "Amarillo_roof0.png",
+	"frame": {"x":282,"y":2,"w":147,"h":86},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":86},
+	"sourceSize": {"w":147,"h":86}
+},
+{
+	"filename": "Amarillo_roof1.png",
+	"frame": {"x":345,"y":423,"w":80,"h":61},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":80,"h":61},
+	"sourceSize": {"w":80,"h":61}
+},
+{
+	"filename": "Amarillo_roof10.png",
+	"frame": {"x":427,"y":423,"w":80,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":80,"h":53},
+	"sourceSize": {"w":81,"h":53}
+},
+{
+	"filename": "Amarillo_roof11.png",
+	"frame": {"x":121,"y":346,"w":111,"h":62},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":62},
+	"sourceSize": {"w":111,"h":62}
+},
+{
+	"filename": "Amarillo_roof2.png",
+	"frame": {"x":241,"y":403,"w":102,"h":68},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":102,"h":68},
+	"sourceSize": {"w":102,"h":68}
+},
+{
+	"filename": "Amarillo_roof3.png",
+	"frame": {"x":304,"y":185,"w":119,"h":65},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":119,"h":65},
+	"sourceSize": {"w":119,"h":65}
+},
+{
+	"filename": "Amarillo_roof4.png",
+	"frame": {"x":299,"y":252,"w":110,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":110,"h":60},
+	"sourceSize": {"w":110,"h":60}
+},
+{
+	"filename": "Amarillo_roof5.png",
+	"frame": {"x":2,"y":414,"w":125,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":77},
+	"sourceSize": {"w":125,"h":77}
+},
+{
+	"filename": "Amarillo_roof6.png",
+	"frame": {"x":373,"y":378,"w":81,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":81,"h":43},
+	"sourceSize": {"w":81,"h":43}
+},
+{
+	"filename": "Amarillo_roof7.png",
+	"frame": {"x":234,"y":314,"w":137,"h":87},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":87},
+	"sourceSize": {"w":137,"h":87}
+},
+{
+	"filename": "Amarillo_roof8.png",
+	"frame": {"x":373,"y":314,"w":94,"h":62},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":94,"h":62},
+	"sourceSize": {"w":94,"h":62}
+},
+{
+	"filename": "Amarillo_roof9.png",
+	"frame": {"x":106,"y":122,"w":85,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":85,"h":131},
+	"sourceSize": {"w":85,"h":131}
+},
+{
+	"filename": "amarillo_0.png",
+	"frame": {"x":2,"y":2,"w":147,"h":118},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":147,"h":118},
+	"sourceSize": {"w":148,"h":118}
+},
+{
+	"filename": "amarillo_1.png",
+	"frame": {"x":431,"y":99,"w":98,"h":102},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":102},
+	"sourceSize": {"w":98,"h":102}
+},
+{
+	"filename": "amarillo_10.png",
+	"frame": {"x":215,"y":227,"w":82,"h":80},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":82,"h":80},
+	"sourceSize": {"w":82,"h":80}
+},
+{
+	"filename": "amarillo_11.png",
+	"frame": {"x":425,"y":203,"w":108,"h":90},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":108,"h":90},
+	"sourceSize": {"w":108,"h":90}
+},
+{
+	"filename": "amarillo_2.png",
+	"frame": {"x":431,"y":2,"w":99,"h":95},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":99,"h":95},
+	"sourceSize": {"w":100,"h":96}
+},
+{
+	"filename": "amarillo_3.png",
+	"frame": {"x":2,"y":281,"w":117,"h":131},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":117,"h":131},
+	"sourceSize": {"w":118,"h":132}
+},
+{
+	"filename": "amarillo_4.png",
+	"frame": {"x":129,"y":410,"w":110,"h":85},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":110,"h":85},
+	"sourceSize": {"w":110,"h":86}
+},
+{
+	"filename": "amarillo_5.png",
+	"frame": {"x":304,"y":90,"w":125,"h":93},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":125,"h":93},
+	"sourceSize": {"w":126,"h":94}
+},
+{
+	"filename": "amarillo_6.png",
+	"frame": {"x":193,"y":111,"w":109,"h":114},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":109,"h":114},
+	"sourceSize": {"w":110,"h":114}
+},
+{
+	"filename": "amarillo_7.png",
+	"frame": {"x":151,"y":2,"w":129,"h":107},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":129,"h":107},
+	"sourceSize": {"w":130,"h":108}
+},
+{
+	"filename": "amarillo_8.png",
+	"frame": {"x":121,"y":255,"w":92,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":92,"h":89},
+	"sourceSize": {"w":92,"h":90}
+},
+{
+	"filename": "amarillo_9.png",
+	"frame": {"x":2,"y":122,"w":102,"h":157},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":102,"h":157},
+	"sourceSize": {"w":102,"h":158}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_amarillo_hitareas.png",
+	"format": "RGBA8888",
+	"size": {"w":536,"h":497},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d8a397c96a8e996ba3ba12545ee2f096:fe51f9da2ffd57447b8bc50db16e1ada:2a0c17afb26b5fa006311bac44e70bfa$"
+}
+}

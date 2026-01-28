@@ -1,0 +1,817 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "line",
+                "children": [
+                    {
+                        "name": "text_1"
+                    },
+                    {
+                        "name": "text_2"
+                    },
+                    {
+                        "name": "description"
+                    }
+                ]
+            },
+            {
+                "name": "title_container",
+                "children": [
+                    {
+                        "name": "title_1"
+                    },
+                    {
+                        "name": "title_2"
+                    }
+                ]
+            },
+            {
+                "name": "mirror",
+                "children": [
+                    {
+                        "name": "character"
+                    },
+                    {
+                        "name": "hat_character"
+                    }
+                ]
+            },
+            {
+                "name": "chips",
+                "children": [
+                    {
+                        "name": "chips_number"
+                    }
+                ]
+            },
+            {
+                "name": "close_map"
+            },
+            {
+                "name": "hat_container",
+                "children": [
+                    {
+                        "name": "arrow_left"
+                    },
+                    {
+                        "name": "arrow_right"
+                    },
+                    {
+                        "name": "hatlabel_1",
+                        "children": [
+                            {
+                                "name": "number"
+                            },
+                            {
+                                "name": "head",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "hatlabel_2",
+                        "children": [
+                            {
+                                "name": "head",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "hatlabel_3",
+                        "children": [
+                            {
+                                "name": "head",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "hatlabel_4",
+                        "children": [
+                            {
+                                "name": "head",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "hatlabel_5",
+                        "children": [
+                            {
+                                "name": "head",
+                                "children": [
+                                    {
+                                        "name": "hat"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "number"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "menu_container",
+                "children": [
+                    {
+                        "name": "menu_1"
+                    },
+                    {
+                        "name": "menu_2"
+                    }
+                ]
+            },
+            {
+                "name": "money_container",
+                "children": [
+                    {
+                        "name": "money_bg"
+                    },
+                    {
+                        "name": "money_text"
+                    },
+                    {
+                        "name": "yes",
+                        "children": [
+                            {
+                                "name": "yes_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "no",
+                        "children": [
+                            {
+                                "name": "no_text"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "menu_button",
+                "children": [
+                    {
+                        "name": "curse_casual"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "line": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 714.1,
+                "height": 6
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": -64
+                }
+            }
+        },
+        "line/text_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "EN POSESIÓN",
+            "align": "center",
+            "position": {
+                "x": 7.7,
+                "y": 27.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "line/text_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "YA TIENES ESTE MODELO",
+            "align": "center",
+            "position": {
+                "x": 68,
+                "y": 139
+            },
+            "anchor": {
+                "x": 0.6,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "line/description": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 15
+            },
+            "text": "AVAILABLE IN AMARILLO, FROT STOCKTON, WICHITA FALLS",
+            "align": "center",
+            "position": {
+                "x": -73.7,
+                "y": 51.9
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "title_container": {
+            "file": "title_container.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_CENTER"
+            }
+        },
+        "title_container/title_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "Amarillo",
+            "align": "left",
+            "position": {
+                "x": 0,
+                "y": -45.7
+            },
+            "type": "text"
+        },
+        "title_container/title_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 45
+            },
+            "text": "EN EL SOMBRERO AZUL",
+            "align": "left",
+            "stroke": "#624029",
+            "strokeThickness": 6,
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "scale": {
+                "x": 0.75,
+                "y": 1
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "mirror": {
+            "file": "mirror.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_LEFT",
+                "offset": {
+                    "x": "-6%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "mirror/character": {
+            "file": "woman.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 105.1,
+                "y": -12.7
+            },
+            "type": "sprite"
+        },
+        "mirror/hat_character": {
+            "file": "hatmirror_woman_5.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 105,
+                "y": -13
+            },
+            "type": "sprite"
+        },
+        "chips": {
+            "file": "chips.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "BOTTOM_CENTER"
+            }
+        },
+        "chips/chips_number": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "58",
+            "align": "left",
+            "stroke": "#624029",
+            "strokeThickness": 6,
+            "position": {
+                "x": 47.2,
+                "y": -5.5
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "close_map": {
+            "file": "close_button.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-6%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "hat_container": {
+            "type": "container",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": -147
+                }
+            }
+        },
+        "hat_container/arrow_left": {
+            "file": "arrow_left.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -462.6,
+                "y": -6.1
+            },
+            "type": "button"
+        },
+        "hat_container/arrow_right": {
+            "file": "arrow_right.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 464,
+                "y": -4
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_1": {
+            "file": "hatlabel_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -349.3,
+                "y": 51
+            },
+            "angle": -45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_1/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "$440",
+            "align": "center",
+            "position": {
+                "x": -25,
+                "y": 6.2
+            },
+            "color": "#692212",
+            "type": "text"
+        },
+        "hat_container/hatlabel_1/head": {
+            "file": "head.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 42.85,
+                "y": 7.5
+            },
+            "angle": 45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_1/head/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": -30.02
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_2": {
+            "file": "hatlabel_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -183.8,
+                "y": 50.4
+            },
+            "angle": -45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_2/head": {
+            "file": "head.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 40.38,
+                "y": 6.29
+            },
+            "angle": 45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_2/head/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 1.4,
+                "y": -30.2
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_2/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "$9999",
+            "align": "center",
+            "position": {
+                "x": -24.7,
+                "y": 6.2
+            },
+            "color": "#692212",
+            "type": "text"
+        },
+        "hat_container/hatlabel_3": {
+            "file": "hatlabel_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -18.5,
+                "y": 50.6
+            },
+            "angle": -45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_3/head": {
+            "file": "head.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 42.85,
+                "y": 4.67
+            },
+            "angle": 45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_3/head/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 1.4,
+                "y": -30.2
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_3/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "$440",
+            "align": "center",
+            "position": {
+                "x": -25,
+                "y": 6.2
+            },
+            "color": "#692212",
+            "type": "text"
+        },
+        "hat_container/hatlabel_4": {
+            "file": "hatlabel_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 147.6,
+                "y": 50.2
+            },
+            "angle": -45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_4/head": {
+            "file": "head.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 42,
+                "y": 4.95
+            },
+            "angle": 45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_4/head/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 1.4,
+                "y": -30.2
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_4/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "$440",
+            "align": "center",
+            "position": {
+                "x": -25,
+                "y": 6.2
+            },
+            "color": "#692212",
+            "type": "text"
+        },
+        "hat_container/hatlabel_5": {
+            "file": "hatlabel_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 313.6,
+                "y": 50.5
+            },
+            "angle": -45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_5/head": {
+            "file": "head.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 43.06,
+                "y": 5.59
+            },
+            "angle": 45,
+            "type": "sprite"
+        },
+        "hat_container/hatlabel_5/head/hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 1.4,
+                "y": -30.2
+            },
+            "type": "button"
+        },
+        "hat_container/hatlabel_5/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "$440",
+            "align": "center",
+            "position": {
+                "x": -24.7,
+                "y": 6.2
+            },
+            "color": "#692212",
+            "type": "text"
+        },
+        "menu_container": {
+            "file": "back_line.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 258,
+                "height": 232
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_LEFT",
+                "offset": {
+                    "x": 268,
+                    "y": 0
+                }
+            }
+        },
+        "menu_container/menu_1": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "TEXT1\n",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -6.4
+            },
+            "type": "text"
+        },
+        "menu_container/menu_2": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "TEXT2\n",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 64.6
+            },
+            "type": "text"
+        },
+        "money_container": {
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "container",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": "-26%"
+                }
+            }
+        },
+        "money_container/money_bg": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 168.9,
+                "height": 47
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "money_container/money_text": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 40
+            },
+            "text": "$440",
+            "align": "center",
+            "stroke": "#624029",
+            "strokeThickness": 6,
+            "position": {
+                "x": -2,
+                "y": -1.5
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.4
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "money_container/yes": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 121.7,
+                "height": 50.7
+            },
+            "position": {
+                "x": 163,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "money_container/yes/yes_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "Ponerse",
+            "align": "center",
+            "position": {
+                "x": 0.9,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "money_container/no": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 121.7,
+                "height": 50.7
+            },
+            "position": {
+                "x": 305.3,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "money_container/no/no_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 28
+            },
+            "text": "Marcharse",
+            "align": "center",
+            "position": {
+                "x": 0.9,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "menu_button": {
+            "file": "gp_menu_button.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_LEFT",
+                "offset": {
+                    "x": "-6%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "menu_button/curse_casual": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "MENÚ",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 2.4
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

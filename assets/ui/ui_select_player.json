@@ -1,0 +1,226 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "button_1",
+                        "children": [
+                            {
+                                "name": "button_blue",
+                                "children": [
+                                    {
+                                        "name": "delete"
+                                    },
+                                    {
+                                        "name": "button_1_text"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "button_white",
+                                "children": [
+                                    {
+                                        "name": "button_1_text"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "exit_button"
+                    },
+                    {
+                        "name": "button_agree",
+                        "children": [
+                            {
+                                "name": "button_agree_text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 565,
+                "height": 267
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "container/button_1": {
+            "position": {
+                "x": -1,
+                "y": 2
+            },
+            "type": "container"
+        },
+        "container/button_1/button_blue": {
+            "file": "blue_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 24
+            },
+            "size": {
+                "width": 495,
+                "height": 66
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/button_1/button_blue/delete": {
+            "file": "white_equis.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 214.4,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/button_1/button_blue/button_1_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Player1",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -2.5
+            },
+            "type": "text"
+        },
+        "container/button_1/button_white": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 495,
+                "height": 66
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/button_1/button_white/button_1_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Nueva",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -2.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MENU",
+            "align": "center",
+            "type": "text",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-1%"
+                }
+            }
+        },
+        "container/exit_button": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "type": "button",
+            "alignment": {
+                "type": "TOP_RIGHT",
+                "offset": {
+                    "x": "-3%",
+                    "y": "-6%"
+                }
+            }
+        },
+        "container/button_agree": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 211.2,
+                "height": 66
+            },
+            "type": "button",
+            "alignment": {
+                "type": "BOTTOM_CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "9%"
+                }
+            }
+        },
+        "container/button_agree/button_agree_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Aceptar",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -1.5
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

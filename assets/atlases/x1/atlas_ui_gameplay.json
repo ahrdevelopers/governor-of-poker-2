@@ -1,0 +1,204 @@
+{"frames": [
+
+{
+	"filename": "back_line.png",
+	"frame": {"x":971,"y":2,"w":128,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":128},
+	"sourceSize": {"w":128,"h":128}
+},
+{
+	"filename": "button_small.png",
+	"frame": {"x":1101,"y":101,"w":91,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":82},
+	"sourceSize": {"w":91,"h":82}
+},
+{
+	"filename": "card_higglight.png",
+	"frame": {"x":1171,"y":185,"w":51,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":4,"w":51,"h":60},
+	"sourceSize": {"w":56,"h":64}
+},
+{
+	"filename": "container_table.png",
+	"frame": {"x":193,"y":195,"w":193,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":193,"h":43},
+	"sourceSize": {"w":193,"h":43}
+},
+{
+	"filename": "gp_button1.png",
+	"frame": {"x":2,"y":195,"w":189,"h":55},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":189,"h":55},
+	"sourceSize": {"w":189,"h":55}
+},
+{
+	"filename": "gp_button2.png",
+	"frame": {"x":569,"y":195,"w":178,"h":56},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":178,"h":56},
+	"sourceSize": {"w":178,"h":56}
+},
+{
+	"filename": "gp_button3.png",
+	"frame": {"x":388,"y":195,"w":179,"h":55},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":179,"h":55},
+	"sourceSize": {"w":179,"h":55}
+},
+{
+	"filename": "gp_button4.png",
+	"frame": {"x":749,"y":165,"w":177,"h":54},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":54},
+	"sourceSize": {"w":177,"h":54}
+},
+{
+	"filename": "gp_menu_button.png",
+	"frame": {"x":971,"y":132,"w":117,"h":44},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":44},
+	"sourceSize": {"w":117,"h":44}
+},
+{
+	"filename": "gp_podium.png",
+	"frame": {"x":1194,"y":101,"w":65,"h":71},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":65,"h":71},
+	"sourceSize": {"w":65,"h":71}
+},
+{
+	"filename": "gp_slider.png",
+	"frame": {"x":718,"y":138,"w":26,"h":45},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":26,"h":45},
+	"sourceSize": {"w":26,"h":45}
+},
+{
+	"filename": "gp_slider_base.png",
+	"frame": {"x":2,"y":138,"w":677,"h":55},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":677,"h":55},
+	"sourceSize": {"w":677,"h":55}
+},
+{
+	"filename": "gp_tutorial.png",
+	"frame": {"x":965,"y":178,"w":68,"h":73},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":73},
+	"sourceSize": {"w":68,"h":73}
+},
+{
+	"filename": "house_1.png",
+	"frame": {"x":681,"y":138,"w":35,"h":40},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":35,"h":40},
+	"sourceSize": {"w":35,"h":40}
+},
+{
+	"filename": "house_2.png",
+	"frame": {"x":928,"y":165,"w":35,"h":40},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":35,"h":40},
+	"sourceSize": {"w":35,"h":40}
+},
+{
+	"filename": "house_base.png",
+	"frame": {"x":1224,"y":174,"w":31,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":33},
+	"sourceSize": {"w":31,"h":33}
+},
+{
+	"filename": "house_stake.png",
+	"frame": {"x":1224,"y":209,"w":31,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":33},
+	"sourceSize": {"w":31,"h":33}
+},
+{
+	"filename": "info_button.png",
+	"frame": {"x":1035,"y":178,"w":64,"h":73},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":64,"h":73},
+	"sourceSize": {"w":64,"h":73}
+},
+{
+	"filename": "key_table.png",
+	"frame": {"x":928,"y":207,"w":25,"h":36},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":36},
+	"sourceSize": {"w":25,"h":36}
+},
+{
+	"filename": "mm_line.png",
+	"frame": {"x":971,"y":2,"w":128,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":128},
+	"sourceSize": {"w":128,"h":128}
+},
+{
+	"filename": "shadow.png",
+	"frame": {"x":2,"y":2,"w":758,"h":134},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":758,"h":134},
+	"sourceSize": {"w":758,"h":134}
+},
+{
+	"filename": "upsell_device_phone.png",
+	"frame": {"x":1101,"y":2,"w":153,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":153,"h":97},
+	"sourceSize": {"w":153,"h":97}
+},
+{
+	"filename": "upsell_device_tablet.png",
+	"frame": {"x":762,"y":2,"w":207,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":207,"h":161},
+	"sourceSize": {"w":207,"h":161}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":1101,"y":185,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_gameplay.png",
+	"format": "RGBA8888",
+	"size": {"w":1261,"h":254},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:eb53dcc71a5013deb8d7c7c326118a92:610d46ab44675bc9cb004b4c96c49565:4078b09602400f2d1c69273d5c271aa9$"
+}
+}

@@ -1,0 +1,220 @@
+{"frames": [
+
+{
+	"filename": "IF_house_icon02.png",
+	"frame": {"x":811,"y":194,"w":43,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":43,"h":49},
+	"sourceSize": {"w":43,"h":49}
+},
+{
+	"filename": "IF_house_icon03.png",
+	"frame": {"x":809,"y":245,"w":43,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":43,"h":49},
+	"sourceSize": {"w":43,"h":49}
+},
+{
+	"filename": "back_line.png",
+	"frame": {"x":498,"y":2,"w":128,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":128},
+	"sourceSize": {"w":128,"h":128}
+},
+{
+	"filename": "c_bar1.png",
+	"frame": {"x":776,"y":60,"w":194,"h":42},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":194,"h":42},
+	"sourceSize": {"w":194,"h":42}
+},
+{
+	"filename": "c_bar2.png",
+	"frame": {"x":776,"y":104,"w":194,"h":42},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":194,"h":42},
+	"sourceSize": {"w":194,"h":42}
+},
+{
+	"filename": "c_bar_base.png",
+	"frame": {"x":628,"y":2,"w":128,"h":64},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":64},
+	"sourceSize": {"w":128,"h":64}
+},
+{
+	"filename": "c_bet.png",
+	"frame": {"x":622,"y":225,"w":77,"h":65},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":77,"h":65},
+	"sourceSize": {"w":77,"h":65}
+},
+{
+	"filename": "c_city_name.png",
+	"frame": {"x":758,"y":2,"w":209,"h":56},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":209,"h":56},
+	"sourceSize": {"w":209,"h":56}
+},
+{
+	"filename": "c_container_1.png",
+	"frame": {"x":854,"y":245,"w":107,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":107,"h":43},
+	"sourceSize": {"w":107,"h":43}
+},
+{
+	"filename": "c_day_container.png",
+	"frame": {"x":498,"y":132,"w":105,"h":124},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":105,"h":124},
+	"sourceSize": {"w":105,"h":124}
+},
+{
+	"filename": "c_icon_house.png",
+	"frame": {"x":680,"y":132,"w":55,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":55,"h":60},
+	"sourceSize": {"w":55,"h":60}
+},
+{
+	"filename": "c_map_button.png",
+	"frame": {"x":856,"y":148,"w":128,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":49},
+	"sourceSize": {"w":128,"h":49}
+},
+{
+	"filename": "close_map.png",
+	"frame": {"x":628,"y":68,"w":62,"h":62},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":62,"h":62},
+	"sourceSize": {"w":62,"h":62}
+},
+{
+	"filename": "freechip1.png",
+	"frame": {"x":701,"y":248,"w":52,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":49},
+	"sourceSize": {"w":52,"h":49}
+},
+{
+	"filename": "freechip2.png",
+	"frame": {"x":755,"y":236,"w":52,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":49},
+	"sourceSize": {"w":52,"h":49}
+},
+{
+	"filename": "freechip_button1.png",
+	"frame": {"x":498,"y":258,"w":60,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":48},
+	"sourceSize": {"w":60,"h":48}
+},
+{
+	"filename": "freechip_button2.png",
+	"frame": {"x":560,"y":258,"w":60,"h":48},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":48},
+	"sourceSize": {"w":60,"h":48}
+},
+{
+	"filename": "gp_menu_button.png",
+	"frame": {"x":737,"y":148,"w":117,"h":44},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":44},
+	"sourceSize": {"w":117,"h":44}
+},
+{
+	"filename": "icons_red_03.png",
+	"frame": {"x":856,"y":199,"w":51,"h":40},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":7,"w":51,"h":40},
+	"sourceSize": {"w":54,"h":54}
+},
+{
+	"filename": "icons_yellow_01.png",
+	"frame": {"x":692,"y":68,"w":28,"h":54},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":0,"w":28,"h":54},
+	"sourceSize": {"w":54,"h":54}
+},
+{
+	"filename": "icons_yellow_02.png",
+	"frame": {"x":755,"y":194,"w":54,"h":40},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":7,"w":54,"h":40},
+	"sourceSize": {"w":54,"h":54}
+},
+{
+	"filename": "icons_yellow_03.png",
+	"frame": {"x":909,"y":199,"w":51,"h":40},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":7,"w":51,"h":40},
+	"sourceSize": {"w":54,"h":54}
+},
+{
+	"filename": "icons_yellow_04.png",
+	"frame": {"x":722,"y":68,"w":52,"h":52},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":52},
+	"sourceSize": {"w":52,"h":52}
+},
+{
+	"filename": "icons_yellow_07.png",
+	"frame": {"x":701,"y":194,"w":52,"h":52},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":39,"w":52,"h":52},
+	"sourceSize": {"w":73,"h":91}
+},
+{
+	"filename": "icons_yellow_08.png",
+	"frame": {"x":605,"y":132,"w":73,"h":91},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":73,"h":91},
+	"sourceSize": {"w":73,"h":91}
+},
+{
+	"filename": "train03.png",
+	"frame": {"x":2,"y":2,"w":494,"h":304},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":494,"h":304},
+	"sourceSize": {"w":494,"h":304}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_city.png",
+	"format": "RGBA8888",
+	"size": {"w":986,"h":308},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f8c660713f5aff109445f9c75a4185c3:c8b55d65964d005f9991ae8ed1f8cdb3:b7531666b15522636c21cd093a9220bc$"
+}
+}

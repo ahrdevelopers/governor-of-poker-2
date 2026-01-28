@@ -1,0 +1,194 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "menu_title"
+                    },
+                    {
+                        "name": "exit_button"
+                    },
+                    {
+                        "name": "button_1",
+                        "children": [
+                            {
+                                "name": "button_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "agree",
+                        "children": [
+                            {
+                                "name": "agree_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "button_disabled",
+                        "children": [
+                            {
+                                "name": "button_text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 565,
+                "height": 266
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "-2%"
+                }
+            }
+        },
+        "container/menu_title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MENU",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -102.8
+            },
+            "type": "text"
+        },
+        "container/exit_button": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 249,
+                "y": -107
+            },
+            "type": "button"
+        },
+        "container/button_1": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 328.4,
+                "height": 66
+            },
+            "position": {
+                "x": 0,
+                "y": 8
+            },
+            "type": "button"
+        },
+        "container/button_1/button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "TUTORIAL",
+            "align": "left",
+            "position": {
+                "x": 0,
+                "y": 1.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/agree": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 211.2,
+                "height": 66
+            },
+            "position": {
+                "x": -1,
+                "y": 131
+            },
+            "type": "button"
+        },
+        "container/agree/agree_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "Aceptar",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -2.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/button_disabled": {
+            "file": "disabled_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 328.4,
+                "height": 66
+            },
+            "position": {
+                "x": 0,
+                "y": 8
+            },
+            "type": "button"
+        },
+        "container/button_disabled/button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "TUTORIAL",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 1.2
+            },
+            "color": "#4e4e4e",
+            "type": "text"
+        }
+    }
+}

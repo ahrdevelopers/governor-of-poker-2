@@ -1,0 +1,1586 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "flower_left"
+                    },
+                    {
+                        "name": "flower_right"
+                    },
+                    {
+                        "name": "menu_1_normal"
+                    },
+                    {
+                        "name": "menu_1_press"
+                    },
+                    {
+                        "name": "menu_2_normal"
+                    },
+                    {
+                        "name": "menu_2_press"
+                    },
+                    {
+                        "name": "menu_3_normal"
+                    },
+                    {
+                        "name": "menu_3_press"
+                    },
+                    {
+                        "name": "menu_4_normal"
+                    },
+                    {
+                        "name": "menu_4_press"
+                    },
+                    {
+                        "name": "menu_5_normal"
+                    },
+                    {
+                        "name": "menu_5_press"
+                    },
+                    {
+                        "name": "menu_6_normal"
+                    },
+                    {
+                        "name": "menu_6_press"
+                    },
+                    {
+                        "name": "title_2"
+                    },
+                    {
+                        "name": "info_1",
+                        "children": [
+                            {
+                                "name": "description"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "info_2",
+                        "children": [
+                            {
+                                "name": "desription"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "info_3",
+                        "children": [
+                            {
+                                "name": "desription"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "close_button",
+                        "children": [
+                            {
+                                "name": "close_button_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "card_container",
+                        "children": [
+                            {
+                                "name": "card_container10",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container9",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container8",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container7",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container6",
+                                "children": [
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container5",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container4",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container3",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container2",
+                                "children": [
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "card_container1",
+                                "children": [
+                                    {
+                                        "name": "desciption"
+                                    },
+                                    {
+                                        "name": "number"
+                                    },
+                                    {
+                                        "name": "card_1"
+                                    },
+                                    {
+                                        "name": "card_2"
+                                    },
+                                    {
+                                        "name": "card_3"
+                                    },
+                                    {
+                                        "name": "card_4"
+                                    },
+                                    {
+                                        "name": "card_5"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "container1.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "0%"
+                }
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 45
+            },
+            "text": "INSTRUCCIONES",
+            "align": "center",
+            "stroke": "#624029",
+            "strokeThickness": 8,
+            "position": {
+                "x": 0,
+                "y": -310
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/flower_left": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -225,
+                "y": -311
+            },
+            "type": "sprite"
+        },
+        "container/flower_right": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 219,
+                "y": -311
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "sprite"
+        },
+        "container/menu_1_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Mano de poquer",
+            "align": "center",
+            "position": {
+                "x": -380,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_1_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Mano de poquer",
+            "align": "center",
+            "position": {
+                "x": -380,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/menu_2_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Ciegas",
+            "align": "center",
+            "position": {
+                "x": -202,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_2_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Ciegas",
+            "align": "center",
+            "position": {
+                "x": -202,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/menu_3_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": -62,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_3_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": -62,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/menu_4_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 79,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_4_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 79,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/menu_5_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 220,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_5_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 220,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/menu_6_normal": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 365,
+                "y": -263
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/menu_6_press": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 23
+            },
+            "text": "Pre-flop",
+            "align": "center",
+            "position": {
+                "x": 365,
+                "y": -263
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/title_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 40
+            },
+            "text": "TURN Y RIVER",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -206
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "TURN",
+            "align": "center",
+            "position": {
+                "x": -391,
+                "y": -138
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_1/description": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 17
+            },
+            "text": "In Texas\nIn Texas",
+            "align": "left",
+            "position": {
+                "x": 1,
+                "y": 10.4
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "RIVER",
+            "align": "center",
+            "position": {
+                "x": -391,
+                "y": -34
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_2/desription": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 17
+            },
+            "text": "Before\nBefore\nBefore",
+            "align": "left",
+            "position": {
+                "x": 1,
+                "y": 10
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_3": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "RIVER",
+            "align": "left",
+            "position": {
+                "x": -391,
+                "y": 87
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/info_3/desription": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 17
+            },
+            "text": "The player\nThe player\nThe player\nThe player",
+            "align": "left",
+            "position": {
+                "x": 1,
+                "y": 10
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/close_button": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 150.5,
+                "height": 55.4
+            },
+            "position": {
+                "x": 0,
+                "y": 326.3
+            },
+            "type": "button"
+        },
+        "container/close_button/close_button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "Close",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 1.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container": {
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container10": {
+            "position": {
+                "x": -126,
+                "y": 203
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container10/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container10/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container10/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container10/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container10/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container10/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container10/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container9": {
+            "position": {
+                "x": -126,
+                "y": 163
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container9/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container9/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container9/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container9/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container9/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container9/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container9/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container8": {
+            "position": {
+                "x": -126,
+                "y": 123
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container8/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container8/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container8/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container8/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container8/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container8/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container8/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container7": {
+            "position": {
+                "x": -126,
+                "y": 83
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container7/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container7/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container7/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container7/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container7/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container7/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container7/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container6": {
+            "position": {
+                "x": -126,
+                "y": 44
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container6/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container6/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container6/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container6/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container6/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container6/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container6/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container5": {
+            "position": {
+                "x": -126,
+                "y": 4
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container5/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container5/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container5/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container5/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container5/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container5/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container5/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container4": {
+            "position": {
+                "x": -126,
+                "y": -36
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container4/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container4/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container4/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container4/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container4/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container4/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container4/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container3": {
+            "position": {
+                "x": -126,
+                "y": -77
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container3/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container3/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container3/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container3/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container3/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container3/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container3/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container2": {
+            "position": {
+                "x": -126,
+                "y": -117
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container2/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container2/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container2/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container2/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container2/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container2/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container2/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container1": {
+            "position": {
+                "x": -126,
+                "y": -156
+            },
+            "type": "container"
+        },
+        "container/card_container/card_container1/desciption": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "ESCALERA REAL",
+            "align": "center",
+            "position": {
+                "x": 165,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container1/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "1\n",
+            "align": "center",
+            "position": {
+                "x": -130.6,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/card_container/card_container1/card_1": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -56,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container1/card_2": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -26.3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container1/card_3": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container1/card_4": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 33.2,
+                "y": -4
+            },
+            "type": "sprite"
+        },
+        "container/card_container/card_container1/card_5": {
+            "file": "card.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 62.5,
+                "y": -4
+            },
+            "type": "sprite"
+        }
+    }
+}

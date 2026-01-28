@@ -1,0 +1,37 @@
+{
+    "name": "city_mark",
+    "speed": 0.455,
+    "mode": "loop",
+    "data": {
+        "circle_1": {
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0.8
+                },
+                {
+                    "frame": 217,
+                    "value": 1.18
+                },
+                {
+                    "frame": 467,
+                    "value": 0.8
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0.8
+                },
+                {
+                    "frame": 217,
+                    "value": 1.18
+                },
+                {
+                    "frame": 467,
+                    "value": 0.8
+                }
+            ]
+        }
+    }
+}

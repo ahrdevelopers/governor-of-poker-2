@@ -1,0 +1,364 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "exit_button"
+                    },
+                    {
+                        "name": "agree",
+                        "children": [
+                            {
+                                "name": "agree_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "on",
+                        "children": [
+                            {
+                                "name": "on_blue",
+                                "children": [
+                                    {
+                                        "name": "on_text"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "on_white",
+                                "children": [
+                                    {
+                                        "name": "on_text"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "off",
+                        "children": [
+                            {
+                                "name": "off_white",
+                                "children": [
+                                    {
+                                        "name": "off_text"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "off_blue",
+                                "children": [
+                                    {
+                                        "name": "off_text"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "flag",
+                        "children": [
+                            {
+                                "name": "flag_container"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "music"
+                    },
+                    {
+                        "name": "languaje"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "orange01.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 54,
+                "bottom": 17,
+                "left": 12,
+                "right": 11
+            },
+            "size": {
+                "width": 565,
+                "height": 303
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER"
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "OPTIONS",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -122.6
+            },
+            "type": "text"
+        },
+        "container/exit_button": {
+            "file": "exit.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 249,
+                "y": -126
+            },
+            "type": "button"
+        },
+        "container/agree": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 211.2,
+                "height": 66
+            },
+            "position": {
+                "x": -1,
+                "y": 145
+            },
+            "type": "button"
+        },
+        "container/agree/agree_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 45
+            },
+            "text": "OK",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -1.1
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/on": {
+            "position": {
+                "x": -6.5,
+                "y": -35.4
+            },
+            "type": "container"
+        },
+        "container/on/on_blue": {
+            "file": "blue_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 24
+            },
+            "size": {
+                "width": 120.7,
+                "height": 55.6
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/on/on_blue/on_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "ENCENDER",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.8
+            },
+            "type": "text"
+        },
+        "container/on/on_white": {
+            "file": "white_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 27
+            },
+            "size": {
+                "width": 120.7,
+                "height": 55.6
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/on/on_white/on_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "ENCENDER",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/off": {
+            "position": {
+                "x": 142.4,
+                "y": -36.4
+            },
+            "type": "container"
+        },
+        "container/off/off_white": {
+            "file": "white_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 27
+            },
+            "size": {
+                "width": 105,
+                "height": 51.9
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/off/off_white/off_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "APAGAR",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.4
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/off/off_blue": {
+            "file": "blue_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 24
+            },
+            "size": {
+                "width": 105,
+                "height": 51.9
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "container/off/off_blue/off_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 30
+            },
+            "text": "APAGAR",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 0.4
+            },
+            "type": "text"
+        },
+        "container/flag": {
+            "file": "flag_american.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -6.5,
+                "y": 41.3
+            },
+            "type": "button"
+        },
+        "container/flag/flag_container": {
+            "file": "white_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 3,
+                "bottom": 7,
+                "left": 26,
+                "right": 27
+            },
+            "size": {
+                "width": 105,
+                "height": 53.1
+            },
+            "position": {
+                "x": 0.3,
+                "y": 2.1
+            },
+            "type": "sprite"
+        },
+        "container/music": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "MUSICA",
+            "align": "center",
+            "position": {
+                "x": -167.3,
+                "y": -36.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/languaje": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 40
+            },
+            "text": "IDIOMA",
+            "align": "center",
+            "position": {
+                "x": -167.3,
+                "y": 41.3
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

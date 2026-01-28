@@ -1,0 +1,132 @@
+{"frames": [
+
+{
+	"filename": "hat_man_1.png",
+	"frame": {"x":698,"y":246,"w":178,"h":111},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":47,"w":178,"h":111},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_man_2.png",
+	"frame": {"x":677,"y":359,"w":178,"h":111},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":46,"w":178,"h":111},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_man_3.png",
+	"frame": {"x":659,"y":472,"w":173,"h":126},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":55,"w":173,"h":126},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_man_4.png",
+	"frame": {"x":698,"y":2,"w":193,"h":125},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":59,"w":193,"h":125},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_man_5.png",
+	"frame": {"x":698,"y":129,"w":180,"h":115},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":50,"w":180,"h":115},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_woman_1.png",
+	"frame": {"x":444,"y":410,"w":105,"h":189},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":105,"h":189},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_woman_2.png",
+	"frame": {"x":551,"y":410,"w":106,"h":188},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":106,"h":188},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_woman_3.png",
+	"frame": {"x":893,"y":2,"w":115,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":34,"w":115,"h":113},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_woman_4.png",
+	"frame": {"x":893,"y":117,"w":112,"h":116},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":33,"w":112,"h":116},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "hat_woman_5.png",
+	"frame": {"x":581,"y":262,"w":94,"h":116},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":24,"w":94,"h":116},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "man.png",
+	"frame": {"x":444,"y":262,"w":135,"h":141},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":104,"w":135,"h":141},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "newspaper_3.png",
+	"frame": {"x":2,"y":2,"w":440,"h":572},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":440,"h":572},
+	"sourceSize": {"w":440,"h":572}
+},
+{
+	"filename": "newspaper_amarillo.png",
+	"frame": {"x":444,"y":2,"w":252,"h":258},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":252,"h":258},
+	"sourceSize": {"w":252,"h":258}
+},
+{
+	"filename": "woman.png",
+	"frame": {"x":880,"y":235,"w":130,"h":173},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":72,"w":130,"h":173},
+	"sourceSize": {"w":193,"h":245}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":834,"y":472,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_newspaper_2.png",
+	"format": "RGBA8888",
+	"size": {"w":1012,"h":605},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f7ae743afbb6b2ff968103599577a931:7f56ec15d49877e923f8dba418fe7d56:e9037beed5c5b90377d2182eddf38db7$"
+}
+}

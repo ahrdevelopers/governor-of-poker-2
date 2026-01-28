@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "newspaper_1.png",
+	"frame": {"x":2,"y":2,"w":443,"h":575},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":443,"h":575},
+	"sourceSize": {"w":443,"h":575}
+},
+{
+	"filename": "newspaper_2.png",
+	"frame": {"x":2,"y":579,"w":442,"h":574},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":442,"h":574},
+	"sourceSize": {"w":442,"h":574}
+},
+{
+	"filename": "yellow_button.png",
+	"frame": {"x":2,"y":1155,"w":68,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":66},
+	"sourceSize": {"w":68,"h":66}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_newspaper.png",
+	"format": "RGBA8888",
+	"size": {"w":447,"h":1223},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:4cd59177ff077e7892c839d34ff13e4c:107e610a3f69da91903734d098b85fc2:50e140579dbb4a7b494c6f1924ffb533$"
+}
+}

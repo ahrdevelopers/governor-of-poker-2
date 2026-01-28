@@ -1,0 +1,1093 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "map_line"
+            },
+            {
+                "name": "lubbock",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "coaltmine",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "fortstockton",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "abilene",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "sanangelo",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "killen",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "austin",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "waco",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "arlington",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "fortworth",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "wichitafalls",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "dallas",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "amarillo",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "elpaso",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1",
+                        "children": [
+                            {
+                                "name": "circle_2"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "oilfield",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "longview",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "houston",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "galveston",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ],
+                "animations": [
+                    "city_mark"
+                ]
+            },
+            {
+                "name": "victoria",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "rockport",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ],
+                "animations": [
+                    "city_mark"
+                ]
+            },
+            {
+                "name": "san_antonio",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "copper_mine",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "national_park",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "gold_mine",
+                "children": [
+                    {
+                        "name": "name"
+                    },
+                    {
+                        "name": "circle_1"
+                    }
+                ]
+            },
+            {
+                "name": "hat"
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "map_line": {
+            "file": "map_line.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 587.3,
+                "y": 71.3
+            },
+            "angle": -31,
+            "type": "sprite"
+        },
+        "lubbock": {
+            "position": {
+                "x": 537.8,
+                "y": 151.2
+            },
+            "type": "container"
+        },
+        "lubbock/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Lubbock",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -36.7,
+                "y": -26.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "lubbock/circle_1": {
+            "file": "yellow_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "coaltmine": {
+            "position": {
+                "x": 635.3,
+                "y": 144.4
+            },
+            "type": "container"
+        },
+        "coaltmine/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Mina de carbón",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 35.2,
+                "y": -51.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "coaltmine/circle_1": {
+            "file": "yellow_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "fortstockton": {
+            "position": {
+                "x": 458.5,
+                "y": 390.4
+            },
+            "type": "container"
+        },
+        "fortstockton/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Fort Stockton",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -56.5,
+                "y": 29.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "fortstockton/circle_1": {
+            "file": "yellow_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "abilene": {
+            "position": {
+                "x": 685.1,
+                "y": 249
+            },
+            "type": "container"
+        },
+        "abilene/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Abilene",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -49.2,
+                "y": 14.6
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "abilene/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "sanangelo": {
+            "position": {
+                "x": 610.7,
+                "y": 339.4
+            },
+            "type": "container"
+        },
+        "sanangelo/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "San Angelo",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -48.7,
+                "y": -22.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "sanangelo/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "killen": {
+            "position": {
+                "x": 745.5,
+                "y": 382.9
+            },
+            "type": "container"
+        },
+        "killen/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Killeen",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 14.1,
+                "y": -28.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "killen/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "austin": {
+            "position": {
+                "x": 859.6,
+                "y": 450
+            },
+            "type": "container"
+        },
+        "austin/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Austin",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -42.9,
+                "y": 24.6
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "austin/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "waco": {
+            "position": {
+                "x": 887.5,
+                "y": 337.2
+            },
+            "type": "container"
+        },
+        "waco/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Waco",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -42.9,
+                "y": -6.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "waco/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "arlington": {
+            "position": {
+                "x": 903.8,
+                "y": 260.3
+            },
+            "type": "container"
+        },
+        "arlington/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Arlington",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 27.2,
+                "y": 33.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "arlington/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "fortworth": {
+            "position": {
+                "x": 829.3,
+                "y": 224
+            },
+            "type": "container"
+        },
+        "fortworth/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Fort Worth",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -59,
+                "y": 5.4
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "fortworth/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "wichitafalls": {
+            "position": {
+                "x": 830.3,
+                "y": 125.9
+            },
+            "type": "container"
+        },
+        "wichitafalls/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Wichita Falls",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 31.6,
+                "y": -26.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "wichitafalls/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "dallas": {
+            "position": {
+                "x": 934.4,
+                "y": 216.8
+            },
+            "type": "container"
+        },
+        "dallas/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Dallas",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 40.9,
+                "y": 6.8
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "dallas/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "amarillo": {
+            "position": {
+                "x": 536,
+                "y": -5
+            },
+            "type": "container"
+        },
+        "amarillo/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Amarillo",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 31,
+                "y": -26.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "amarillo/circle_1": {
+            "file": "yellow_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "elpaso": {
+            "position": {
+                "x": 251.2,
+                "y": 322.4
+            },
+            "type": "container"
+        },
+        "elpaso/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "El Paso",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 28.5,
+                "y": 35.9
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "elpaso/circle_1": {
+            "file": "blue_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "elpaso/circle_1/circle_2": {
+            "file": "red_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "oilfield": {
+            "position": {
+                "x": 1060.6,
+                "y": 170.9
+            },
+            "type": "container"
+        },
+        "oilfield/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Oilfield",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 37.5,
+                "y": -30.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "oilfield/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "longview": {
+            "position": {
+                "x": 1077,
+                "y": 240.5
+            },
+            "type": "container"
+        },
+        "longview/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Longview",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 26.8,
+                "y": 30.6
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "longview/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "houston": {
+            "position": {
+                "x": 1038.1,
+                "y": 487.5
+            },
+            "type": "container"
+        },
+        "houston/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Houston",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 18.5,
+                "y": -27.4
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "houston/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "galveston": {
+            "position": {
+                "x": 1112,
+                "y": 511
+            },
+            "type": "container"
+        },
+        "galveston/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Galveston",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 36.7,
+                "y": 29.9
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "galveston/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "victoria": {
+            "position": {
+                "x": 935,
+                "y": 549
+            },
+            "type": "container"
+        },
+        "victoria/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Victoria",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 18.5,
+                "y": -30.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "victoria/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "rockport": {
+            "position": {
+                "x": 908,
+                "y": 664
+            },
+            "type": "container"
+        },
+        "rockport/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Rockport",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": 60,
+                "y": 25.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "rockport/circle_1": {
+            "file": "green_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "san_antonio": {
+            "position": {
+                "x": 804.1,
+                "y": 529.5
+            },
+            "type": "container"
+        },
+        "san_antonio/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "San Antonio",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 2,
+            "position": {
+                "x": -35.1,
+                "y": 35.1
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "san_antonio/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "copper_mine": {
+            "position": {
+                "x": 686.3,
+                "y": 483.7
+            },
+            "type": "container"
+        },
+        "copper_mine/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Copper mine",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 2,
+            "position": {
+                "x": -66.4,
+                "y": 8.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "copper_mine/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "national_park": {
+            "position": {
+                "x": 424.6,
+                "y": 536
+            },
+            "type": "container"
+        },
+        "national_park/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "National Park",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 2,
+            "position": {
+                "x": -66.4,
+                "y": 5.9
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "national_park/circle_1": {
+            "file": "orange_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "gold_mine": {
+            "position": {
+                "x": 796.8,
+                "y": 717.5
+            },
+            "type": "container"
+        },
+        "gold_mine/name": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 20
+            },
+            "text": "Gold mine",
+            "align": "center",
+            "stroke": "#f6d8ab",
+            "strokeThickness": 4,
+            "position": {
+                "x": -59.5,
+                "y": 1.9
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "gold_mine/circle_1": {
+            "file": "purple_circle.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "button"
+        },
+        "hat": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 541,
+                "y": -44
+            },
+            "type": "sprite"
+        }
+    }
+}

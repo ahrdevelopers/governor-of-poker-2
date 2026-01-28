@@ -1,0 +1,537 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "title"
+                    },
+                    {
+                        "name": "flower_left"
+                    },
+                    {
+                        "name": "flower_right"
+                    },
+                    {
+                        "name": "day"
+                    },
+                    {
+                        "name": "container_1",
+                        "children": [
+                            {
+                                "name": "bag"
+                            },
+                            {
+                                "name": "number"
+                            },
+                            {
+                                "name": "name"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "button",
+                        "children": [
+                            {
+                                "name": "button_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "line1"
+                    },
+                    {
+                        "name": "container_2",
+                        "children": [
+                            {
+                                "name": "bag"
+                            },
+                            {
+                                "name": "number"
+                            },
+                            {
+                                "name": "name"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "container_3",
+                        "children": [
+                            {
+                                "name": "bag"
+                            },
+                            {
+                                "name": "number"
+                            },
+                            {
+                                "name": "name"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "total_container",
+                        "children": [
+                            {
+                                "name": "bag"
+                            },
+                            {
+                                "name": "number"
+                            },
+                            {
+                                "name": "name"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "reputation_base",
+                        "children": [
+                            {
+                                "name": "reputation"
+                            },
+                            {
+                                "name": "bar_text"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "line2"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "stats_container.png",
+            "image": "TILED",
+            "size": {
+                "width": 419,
+                "height": 563
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER",
+                "offset": {
+                    "x": "0%",
+                    "y": "0%"
+                }
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 27
+            },
+            "text": "GANANCIAS DE HOY",
+            "align": "center",
+            "stroke": "#624029",
+            "strokeThickness": 6,
+            "position": {
+                "x": 0,
+                "y": -241.7
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/flower_left": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -154.5,
+                "y": -263
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/flower_right": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 154.4,
+                "y": -262.8
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/day": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "DAY 7",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -207.9
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/container_1": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 172,
+                "height": 40.8
+            },
+            "position": {
+                "x": 111.3,
+                "y": -141.9
+            },
+            "type": "sprite"
+        },
+        "container/container_1/bag": {
+            "file": "money_bag.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -86.3,
+                "y": 3.9
+            },
+            "type": "sprite"
+        },
+        "container/container_1/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "-",
+            "align": "center",
+            "stroke": "#ffffff",
+            "strokeThickness": 2,
+            "position": {
+                "x": 0,
+                "y": 6.6
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/container_1/name": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "JUEGOS DE POQUER",
+            "align": "center",
+            "position": {
+                "x": -278.3,
+                "y": 8.9
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/button": {
+            "file": "yellow_button.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 8,
+                "left": 24,
+                "right": 23
+            },
+            "size": {
+                "width": 152.1,
+                "height": 55
+            },
+            "position": {
+                "x": 7,
+                "y": 218
+            },
+            "type": "button"
+        },
+        "container/button/button_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 35
+            },
+            "text": "ACEPTAR",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": -0.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/line1": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 173.4,
+                "height": 5
+            },
+            "position": {
+                "x": 0,
+                "y": -191
+            },
+            "type": "sprite"
+        },
+        "container/container_2": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 172,
+                "height": 40.8
+            },
+            "position": {
+                "x": 111,
+                "y": -84
+            },
+            "type": "sprite"
+        },
+        "container/container_2/bag": {
+            "file": "money_bag.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -86,
+                "y": 1
+            },
+            "type": "sprite"
+        },
+        "container/container_2/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "15",
+            "align": "center",
+            "stroke": "#ffffff",
+            "strokeThickness": 2,
+            "position": {
+                "x": 0,
+                "y": 4
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/container_2/name": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "JUEGOS DE POQUER",
+            "align": "center",
+            "position": {
+                "x": -278,
+                "y": 7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/container_3": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 172,
+                "height": 40.8
+            },
+            "position": {
+                "x": 111,
+                "y": -28
+            },
+            "type": "sprite"
+        },
+        "container/container_3/bag": {
+            "file": "money_bag.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -86,
+                "y": 2
+            },
+            "type": "sprite"
+        },
+        "container/container_3/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "5",
+            "align": "center",
+            "stroke": "#ffffff",
+            "strokeThickness": 2,
+            "position": {
+                "x": 0,
+                "y": 7.1
+            },
+            "color": "#c94211",
+            "type": "text"
+        },
+        "container/container_3/name": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "JUEGOS DE POQUER",
+            "align": "center",
+            "position": {
+                "x": -278,
+                "y": 7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/total_container": {
+            "file": "name_container.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 4,
+                "bottom": 6,
+                "left": 21,
+                "right": 19
+            },
+            "size": {
+                "width": 172,
+                "height": 40.8
+            },
+            "position": {
+                "x": 111,
+                "y": 38
+            },
+            "type": "sprite"
+        },
+        "container/total_container/bag": {
+            "file": "money_bag.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -86,
+                "y": 1
+            },
+            "type": "sprite"
+        },
+        "container/total_container/number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "30",
+            "align": "center",
+            "stroke": "#ffffff",
+            "strokeThickness": 2,
+            "position": {
+                "x": 0,
+                "y": 5.3
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/total_container/name": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "JUEGOS DE POQUER",
+            "align": "center",
+            "position": {
+                "x": -278,
+                "y": 10
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/reputation_base": {
+            "file": "c_bar1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 148
+            },
+            "type": "sprite"
+        },
+        "container/reputation_base/reputation": {
+            "file": "c_bar2.png",
+            "image": "TILED",
+            "size": {
+                "width": 194,
+                "height": 42
+            },
+            "position": {
+                "x": -97,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "type": "sprite"
+        },
+        "container/reputation_base/bar_text": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 25
+            },
+            "text": "REPUTACIÓN",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 2.2
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/line2": {
+            "file": "line.png",
+            "image": "TILED",
+            "size": {
+                "width": 173.4,
+                "height": 5
+            },
+            "position": {
+                "x": 98,
+                "y": 6
+            },
+            "type": "sprite"
+        }
+    }
+}

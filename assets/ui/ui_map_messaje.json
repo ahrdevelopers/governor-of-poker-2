@@ -1,0 +1,107 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "arrow"
+                    },
+                    {
+                        "name": "description"
+                    },
+                    {
+                        "name": "title"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "text_container2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 6,
+                "bottom": 6,
+                "left": 7,
+                "right": 6
+            },
+            "size": {
+                "width": 140.4,
+                "height": 93.5
+            },
+            "position": {
+                "x": 0.7,
+                "y": 13.9
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/arrow": {
+            "file": "Up-Arrow.png",
+            "image": "SIMPLE",
+            "type": "sprite",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": 14.65
+                }
+            }
+        },
+        "container/description": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 15
+            },
+            "text": "To travel to this \ndestination you have\nto own a horse.",
+            "align": "center",
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "color": "#c80706",
+            "type": "text",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": -29.1
+                }
+            }
+        },
+        "container/title": {
+            "font": {
+                "name": "curse_completeregular",
+                "fontSize": 23
+            },
+            "text": "Horse",
+            "align": "center",
+            "anchor": {
+                "x": 0.5,
+                "y": 0
+            },
+            "color": "#c80706",
+            "type": "text",
+            "alignment": {
+                "type": "TOP_CENTER",
+                "offset": {
+                    "x": 0,
+                    "y": -1.15
+                }
+            }
+        }
+    }
+}

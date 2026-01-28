@@ -1,0 +1,252 @@
+{"frames": [
+
+{
+	"filename": "blue_circle.png",
+	"frame": {"x":64,"y":152,"w":44,"h":44},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":44,"h":44},
+	"sourceSize": {"w":44,"h":44}
+},
+{
+	"filename": "gp_player1.png",
+	"frame": {"x":2,"y":58,"w":158,"h":50},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":158,"h":50},
+	"sourceSize": {"w":162,"h":54}
+},
+{
+	"filename": "gp_player2.png",
+	"frame": {"x":2,"y":2,"w":162,"h":54},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":54},
+	"sourceSize": {"w":162,"h":54}
+},
+{
+	"filename": "green_circle.png",
+	"frame": {"x":221,"y":152,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":32,"h":32},
+	"sourceSize": {"w":44,"h":44}
+},
+{
+	"filename": "hat_man_1.png",
+	"frame": {"x":62,"y":198,"w":67,"h":27},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":67,"h":27},
+	"sourceSize": {"w":69,"h":45}
+},
+{
+	"filename": "hat_woman_1.png",
+	"frame": {"x":166,"y":2,"w":61,"h":42},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":61,"h":42},
+	"sourceSize": {"w":69,"h":45}
+},
+{
+	"filename": "house_base.png",
+	"frame": {"x":137,"y":150,"w":31,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":33},
+	"sourceSize": {"w":31,"h":33}
+},
+{
+	"filename": "house_stake.png",
+	"frame": {"x":170,"y":144,"w":31,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":33},
+	"sourceSize": {"w":31,"h":33}
+},
+{
+	"filename": "key_table.png",
+	"frame": {"x":110,"y":152,"w":25,"h":36},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":36},
+	"sourceSize": {"w":25,"h":36}
+},
+{
+	"filename": "map_line.png",
+	"frame": {"x":210,"y":46,"w":9,"h":192},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":9,"h":192},
+	"sourceSize": {"w":9,"h":192}
+},
+{
+	"filename": "mapriverboat.png",
+	"frame": {"x":221,"y":220,"w":36,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":10,"w":36,"h":26},
+	"sourceSize": {"w":36,"h":36}
+},
+{
+	"filename": "mapstagecoachhorses.png",
+	"frame": {"x":90,"y":227,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":10,"w":24,"h":20},
+	"sourceSize": {"w":32,"h":32}
+},
+{
+	"filename": "mapstagecoachwagon.png",
+	"frame": {"x":137,"y":185,"w":29,"h":23},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":9,"w":29,"h":23},
+	"sourceSize": {"w":32,"h":32}
+},
+{
+	"filename": "maptraincoalcar.png",
+	"frame": {"x":62,"y":227,"w":26,"h":22},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":15,"w":26,"h":22},
+	"sourceSize": {"w":42,"h":42}
+},
+{
+	"filename": "maptrainlocomotive.png",
+	"frame": {"x":162,"y":77,"w":37,"h":28},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":13,"w":37,"h":28},
+	"sourceSize": {"w":42,"h":42}
+},
+{
+	"filename": "maptrainwagon.png",
+	"frame": {"x":166,"y":46,"w":42,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":13,"w":42,"h":29},
+	"sourceSize": {"w":42,"h":42}
+},
+{
+	"filename": "mark_bigblind.png",
+	"frame": {"x":221,"y":82,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":34,"h":33},
+	"sourceSize": {"w":34,"h":33}
+},
+{
+	"filename": "mark_dealer.png",
+	"frame": {"x":164,"y":107,"w":37,"h":35},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":37,"h":35},
+	"sourceSize": {"w":37,"h":35}
+},
+{
+	"filename": "mark_smallblind.png",
+	"frame": {"x":221,"y":117,"w":34,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":34,"h":33},
+	"sourceSize": {"w":34,"h":33}
+},
+{
+	"filename": "orange_circle.png",
+	"frame": {"x":221,"y":186,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":32,"h":32},
+	"sourceSize": {"w":44,"h":44}
+},
+{
+	"filename": "particle1.png",
+	"frame": {"x":229,"y":2,"w":38,"h":38},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":38},
+	"sourceSize": {"w":38,"h":38}
+},
+{
+	"filename": "particle2.png",
+	"frame": {"x":229,"y":42,"w":38,"h":38},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":38},
+	"sourceSize": {"w":38,"h":38}
+},
+{
+	"filename": "particle3.png",
+	"frame": {"x":124,"y":110,"w":38,"h":38},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":38},
+	"sourceSize": {"w":38,"h":38}
+},
+{
+	"filename": "purple_circle.png",
+	"frame": {"x":170,"y":179,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":32,"h":32},
+	"sourceSize": {"w":44,"h":44}
+},
+{
+	"filename": "red_circle.png",
+	"frame": {"x":131,"y":210,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":32,"h":32},
+	"sourceSize": {"w":44,"h":44}
+},
+{
+	"filename": "set_green.png",
+	"frame": {"x":2,"y":110,"w":60,"h":41},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":41},
+	"sourceSize": {"w":60,"h":41}
+},
+{
+	"filename": "set_grey.png",
+	"frame": {"x":2,"y":196,"w":58,"h":39},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":58,"h":39},
+	"sourceSize": {"w":60,"h":41}
+},
+{
+	"filename": "set_red.png",
+	"frame": {"x":64,"y":110,"w":58,"h":40},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":58,"h":40},
+	"sourceSize": {"w":60,"h":41}
+},
+{
+	"filename": "set_white.png",
+	"frame": {"x":2,"y":153,"w":60,"h":41},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":41},
+	"sourceSize": {"w":60,"h":41}
+},
+{
+	"filename": "yellow_circle.png",
+	"frame": {"x":165,"y":213,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":6,"w":32,"h":32},
+	"sourceSize": {"w":44,"h":44}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_assets.png",
+	"format": "RGBA8888",
+	"size": {"w":269,"h":251},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:ac8ff77e6cd7ecdbb08bd24bc9d8f999:9fec36bf3d1ddba5c2fc6c81d580dba0:8ce12a1a2b7fb59c287067fb743459ed$"
+}
+}

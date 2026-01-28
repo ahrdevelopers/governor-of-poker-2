@@ -1,0 +1,1306 @@
+{
+    "hierarchy": {
+        "name": "Canvas",
+        "children": [
+            {
+                "name": "container",
+                "children": [
+                    {
+                        "name": "line"
+                    },
+                    {
+                        "name": "title_1"
+                    },
+                    {
+                        "name": "title_2"
+                    },
+                    {
+                        "name": "flower_left"
+                    },
+                    {
+                        "name": "flower_right"
+                    },
+                    {
+                        "name": "player_1",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_2",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_3",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_4",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "player_5",
+                        "children": [
+                            {
+                                "name": "normal",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "select",
+                                "children": [
+                                    {
+                                        "name": "place"
+                                    },
+                                    {
+                                        "name": "name"
+                                    },
+                                    {
+                                        "name": "money_sign"
+                                    },
+                                    {
+                                        "name": "money_number"
+                                    },
+                                    {
+                                        "name": "table"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "players"
+                    }
+                ]
+            }
+        ]
+    },
+    "properties": {
+        "Canvas": {
+            "design": {
+                "width": 1280,
+                "height": 720
+            },
+            "type": "canvas"
+        },
+        "container": {
+            "file": "container2.png",
+            "image": "SLICED",
+            "slice": {
+                "top": 0,
+                "bottom": 0,
+                "left": 0,
+                "right": 0
+            },
+            "size": {
+                "width": 788,
+                "height": 605
+            },
+            "type": "sprite",
+            "alignment": {
+                "type": "CENTER"
+            }
+        },
+        "container/line": {
+            "file": "line.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": -197
+            },
+            "type": "sprite"
+        },
+        "container/title_1": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 25
+            },
+            "text": "LISTA DE LOS 8 MEJORES",
+            "align": "center",
+            "stroke": "#6e452a",
+            "strokeThickness": 4,
+            "position": {
+                "x": 3,
+                "y": -262.1
+            },
+            "scale": {
+                "x": 0.86,
+                "y": 1.46
+            },
+            "color": "#ffdd66",
+            "type": "text"
+        },
+        "container/title_2": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 30
+            },
+            "text": "AMARILLO TORNEO",
+            "align": "center",
+            "position": {
+                "x": 6,
+                "y": -222.3
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/flower_left": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": -156,
+                "y": -264
+            },
+            "type": "sprite"
+        },
+        "container/flower_right": {
+            "file": "image.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 166,
+                "y": -264
+            },
+            "scale": {
+                "x": -1,
+                "y": 1
+            },
+            "type": "sprite"
+        },
+        "container/player_1": {
+            "position": {
+                "x": -235,
+                "y": -151
+            },
+            "type": "container"
+        },
+        "container/player_1/normal": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/normal/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Bill Austin",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/normal/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_1/select": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_1/select/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "1",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_1/select/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Bill Austin",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_1/select/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_1/select/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_1/select/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_2": {
+            "position": {
+                "x": -236,
+                "y": -107
+            },
+            "type": "container"
+        },
+        "container/player_2/normal": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/normal/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "2",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Zeke Boots",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/normal/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_2/select": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_2/select/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "2",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_2/select/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Zeke Boots",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_2/select/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_2/select/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_2/select/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_3": {
+            "position": {
+                "x": -235,
+                "y": -62
+            },
+            "type": "container"
+        },
+        "container/player_3/normal": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/normal/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "3",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_3",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/normal/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_3/select": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_3/select/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "3",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_3/select/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_3",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_3/select/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_3/select/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_3/select/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_4": {
+            "position": {
+                "x": -236,
+                "y": -20
+            },
+            "type": "container"
+        },
+        "container/player_4/normal": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/normal/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "4",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_4",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/normal/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_4/select": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_4/select/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "4",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_4/select/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_4",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_4/select/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_4/select/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_4/select/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_5": {
+            "position": {
+                "x": -235,
+                "y": 26
+            },
+            "type": "container"
+        },
+        "container/player_5/normal": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/normal/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "5",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_5",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/normal/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#624029",
+            "type": "text"
+        },
+        "container/player_5/select": {
+            "file": "hat_man_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "container/player_5/select/place": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "5",
+            "align": "center",
+            "position": {
+                "x": -37,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_5/select/name": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Player_5",
+            "align": "center",
+            "position": {
+                "x": 26,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_5/select/money_sign": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "$",
+            "align": "center",
+            "position": {
+                "x": 296,
+                "y": 2.7
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_5/select/money_number": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 20
+            },
+            "text": "355",
+            "align": "center",
+            "position": {
+                "x": 335,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/player_5/select/table": {
+            "font": {
+                "name": "arialbold",
+                "fontSize": 20
+            },
+            "text": "Mesa 1",
+            "align": "center",
+            "position": {
+                "x": 434,
+                "y": 2.7
+            },
+            "anchor": {
+                "x": 0,
+                "y": 0.5
+            },
+            "color": "#238bee",
+            "type": "text"
+        },
+        "container/players": {
+            "font": {
+                "name": "edmunds_distressedregular",
+                "fontSize": 18
+            },
+            "text": "Quedan 5 de 5 jugadores",
+            "align": "center",
+            "position": {
+                "x": 0,
+                "y": 192
+            },
+            "color": "#624029",
+            "type": "text"
+        }
+    }
+}

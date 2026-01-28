@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'edmunds_distressedregular';
+    src: url('../fonts/Edmundis/edmundis.eot');
+    src: url('../fonts/Edmundis/edmundis.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/Edmundis/edmundis.woff') format('woff'),
+         url('../fonts/Edmundis/edmundis.ttf') format('truetype'),
+         url('../fonts/Edmundis/edmundis.svg#edmunds_distressedregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}

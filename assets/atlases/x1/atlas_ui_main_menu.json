@@ -1,0 +1,124 @@
+{"frames": [
+
+{
+	"filename": "back_line.png",
+	"frame": {"x":829,"y":373,"w":128,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":128},
+	"sourceSize": {"w":128,"h":128}
+},
+{
+	"filename": "button_facebook.png",
+	"frame": {"x":766,"y":686,"w":83,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":83,"h":82},
+	"sourceSize": {"w":83,"h":82}
+},
+{
+	"filename": "button_small.png",
+	"frame": {"x":845,"y":602,"w":91,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":82},
+	"sourceSize": {"w":91,"h":82}
+},
+{
+	"filename": "demo_logo2.png",
+	"frame": {"x":548,"y":373,"w":279,"h":165},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":279,"h":165},
+	"sourceSize": {"w":279,"h":165}
+},
+{
+	"filename": "mm_character.png",
+	"frame": {"x":2,"y":2,"w":544,"h":615},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":544,"h":615},
+	"sourceSize": {"w":544,"h":615}
+},
+{
+	"filename": "mm_ficha.png",
+	"frame": {"x":508,"y":669,"w":154,"h":117},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":154,"h":117},
+	"sourceSize": {"w":154,"h":117}
+},
+{
+	"filename": "mm_logo.png",
+	"frame": {"x":548,"y":2,"w":437,"h":369},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":437,"h":369},
+	"sourceSize": {"w":437,"h":369}
+},
+{
+	"filename": "mm_menu.png",
+	"frame": {"x":664,"y":669,"w":100,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":100,"h":78},
+	"sourceSize": {"w":100,"h":78}
+},
+{
+	"filename": "mm_play.png",
+	"frame": {"x":548,"y":540,"w":295,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":295,"h":127},
+	"sourceSize": {"w":295,"h":127}
+},
+{
+	"filename": "mm_play2.png",
+	"frame": {"x":2,"y":619,"w":295,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":295,"h":127},
+	"sourceSize": {"w":295,"h":127}
+},
+{
+	"filename": "mm_profile.png",
+	"frame": {"x":938,"y":602,"w":52,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":82},
+	"sourceSize": {"w":52,"h":82}
+},
+{
+	"filename": "mm_settings.png",
+	"frame": {"x":851,"y":686,"w":79,"h":80},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":79,"h":80},
+	"sourceSize": {"w":79,"h":80}
+},
+{
+	"filename": "upsell_device_phone.png",
+	"frame": {"x":845,"y":503,"w":153,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":153,"h":97},
+	"sourceSize": {"w":153,"h":97}
+},
+{
+	"filename": "upsell_device_tablet.png",
+	"frame": {"x":299,"y":619,"w":207,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":207,"h":161},
+	"sourceSize": {"w":207,"h":161}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "atlas_ui_main_menu.png",
+	"format": "RGBA8888",
+	"size": {"w":1000,"h":788},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:0f9f234de89d924ba376e0ebf841d37b:e8bc02ed4bcb0caa75d3db1061e79ce8:eab545f74566fff5fa396a1c12cfe49c$"
+}
+}

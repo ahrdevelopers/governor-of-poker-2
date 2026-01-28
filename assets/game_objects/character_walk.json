@@ -1,0 +1,39 @@
+{
+    "hierarchy": {
+        "name": "character_walk",
+        "children": [
+            {
+                "name": "character"
+            },
+            {
+                "name": "hat"
+            }
+        ],
+        "animations": [
+            "walk_down",
+            "walk_left",
+            "walk_right",
+            "walk_up"
+        ]
+    },
+    "properties": {
+        "character": {
+            "file": "walk_up_1.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "sprite"
+        },
+        "hat": {
+            "file": "hat_1_up.png",
+            "image": "SIMPLE",
+            "position": {
+                "x": 3.7,
+                "y": -28
+            },
+            "type": "sprite"
+        }
+    }
+}

@@ -1,0 +1,1112 @@
+{
+    "name": "particles",
+    "speed": 0.8,
+    "mode": "normal",
+    "data": {
+        "particle1": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        -49.8,
+                        -43.4
+                    ]
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 433,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 583,
+                    "value": -134
+                }
+            ]
+        },
+        "particle2": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 333,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 917,
+                    "value": [
+                        45.1,
+                        -53.4
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 333,
+                    "value": 0
+                },
+                {
+                    "frame": 550,
+                    "value": 1
+                },
+                {
+                    "frame": 917,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 333,
+                    "value": 0
+                },
+                {
+                    "frame": 550,
+                    "value": 1
+                },
+                {
+                    "frame": 917,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 333,
+                    "value": 0
+                },
+                {
+                    "frame": 917,
+                    "value": 143
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 333,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 1
+                },
+                {
+                    "frame": 917,
+                    "value": 0
+                }
+            ]
+        },
+        "particle3": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 183,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 767,
+                    "value": [
+                        -20.5,
+                        -69.8
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 400,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 400,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 767,
+                    "value": -141
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 183,
+                    "value": 1
+                },
+                {
+                    "frame": 617,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 0
+                }
+            ]
+        },
+        "particle4": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        17.3,
+                        0
+                    ]
+                },
+                {
+                    "frame": 117,
+                    "value": [
+                        17.3,
+                        0
+                    ]
+                },
+                {
+                    "frame": 700,
+                    "value": [
+                        60.9,
+                        -51.1
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 117,
+                    "value": 0
+                },
+                {
+                    "frame": 333,
+                    "value": 1
+                },
+                {
+                    "frame": 700,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 117,
+                    "value": 0
+                },
+                {
+                    "frame": 333,
+                    "value": 1
+                },
+                {
+                    "frame": 700,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 117,
+                    "value": 0
+                },
+                {
+                    "frame": 700,
+                    "value": -178
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 117,
+                    "value": 1
+                },
+                {
+                    "frame": 550,
+                    "value": 1
+                },
+                {
+                    "frame": 700,
+                    "value": 0
+                }
+            ]
+        },
+        "particle5": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -22.1,
+                        0
+                    ]
+                },
+                {
+                    "frame": 50,
+                    "value": [
+                        -22.1,
+                        0
+                    ]
+                },
+                {
+                    "frame": 633,
+                    "value": [
+                        -73.3,
+                        -43.7
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 50,
+                    "value": 0
+                },
+                {
+                    "frame": 267,
+                    "value": 1
+                },
+                {
+                    "frame": 633,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 50,
+                    "value": 0
+                },
+                {
+                    "frame": 267,
+                    "value": 1
+                },
+                {
+                    "frame": 633,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 50,
+                    "value": 0
+                },
+                {
+                    "frame": 633,
+                    "value": 206
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 50,
+                    "value": 1
+                },
+                {
+                    "frame": 483,
+                    "value": 1
+                },
+                {
+                    "frame": 633,
+                    "value": 0
+                }
+            ]
+        },
+        "particle6": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        -11.3,
+                        0
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        -8,
+                        -104.8
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 583,
+                    "value": 141
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 433,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ]
+        },
+        "particle7": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 183,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 767,
+                    "value": [
+                        -112.5,
+                        -24.2
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 400,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 400,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 183,
+                    "value": 0
+                },
+                {
+                    "frame": 767,
+                    "value": -102
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 183,
+                    "value": 1
+                },
+                {
+                    "frame": 617,
+                    "value": 1
+                },
+                {
+                    "frame": 767,
+                    "value": 0
+                }
+            ]
+        },
+        "particle8": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 317,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 900,
+                    "value": [
+                        -52.2,
+                        -26.8
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 317,
+                    "value": 0
+                },
+                {
+                    "frame": 533,
+                    "value": 1
+                },
+                {
+                    "frame": 900,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 317,
+                    "value": 0
+                },
+                {
+                    "frame": 533,
+                    "value": 1
+                },
+                {
+                    "frame": 900,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 317,
+                    "value": 0
+                },
+                {
+                    "frame": 900,
+                    "value": -128
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 317,
+                    "value": 1
+                },
+                {
+                    "frame": 750,
+                    "value": 1
+                },
+                {
+                    "frame": 900,
+                    "value": 0
+                }
+            ]
+        },
+        "particle9": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        77.3,
+                        -53.5
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 583,
+                    "value": 120
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 433,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ]
+        },
+        "particle10": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 150,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 733,
+                    "value": [
+                        2.9,
+                        -98.8
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 150,
+                    "value": 0
+                },
+                {
+                    "frame": 367,
+                    "value": 1
+                },
+                {
+                    "frame": 733,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 150,
+                    "value": 0
+                },
+                {
+                    "frame": 367,
+                    "value": 1
+                },
+                {
+                    "frame": 733,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 150,
+                    "value": 0
+                },
+                {
+                    "frame": 733,
+                    "value": 127
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 150,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                },
+                {
+                    "frame": 733,
+                    "value": 0
+                }
+            ]
+        },
+        "particle11": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 267,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 850,
+                    "value": [
+                        87.7,
+                        -27.2
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 267,
+                    "value": 0
+                },
+                {
+                    "frame": 483,
+                    "value": 1
+                },
+                {
+                    "frame": 850,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 267,
+                    "value": 0
+                },
+                {
+                    "frame": 483,
+                    "value": 1
+                },
+                {
+                    "frame": 850,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 267,
+                    "value": 0
+                },
+                {
+                    "frame": 850,
+                    "value": 129
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 700,
+                    "value": 1
+                },
+                {
+                    "frame": 850,
+                    "value": 0
+                }
+            ]
+        },
+        "particle12": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 233,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 817,
+                    "value": [
+                        -71.7,
+                        -69.5
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 233,
+                    "value": 0
+                },
+                {
+                    "frame": 450,
+                    "value": 1
+                },
+                {
+                    "frame": 817,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 233,
+                    "value": 0
+                },
+                {
+                    "frame": 450,
+                    "value": 1
+                },
+                {
+                    "frame": 817,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": -85
+                },
+                {
+                    "frame": 233,
+                    "value": -85
+                },
+                {
+                    "frame": 817,
+                    "value": 153
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 233,
+                    "value": 1
+                },
+                {
+                    "frame": 667,
+                    "value": 1
+                },
+                {
+                    "frame": 817,
+                    "value": 0
+                }
+            ]
+        },
+        "particle13": {
+            "position": [
+                {
+                    "frame": 0,
+                    "value": [
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "frame": 583,
+                    "value": [
+                        18.7,
+                        -70.4
+                    ]
+                }
+            ],
+            "scaleX": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "scaleY": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 217,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 1
+                }
+            ],
+            "angle": [
+                {
+                    "frame": 0,
+                    "value": 0
+                },
+                {
+                    "frame": 583,
+                    "value": 127
+                }
+            ],
+            "alpha": [
+                {
+                    "frame": 0,
+                    "value": 1
+                },
+                {
+                    "frame": 433,
+                    "value": 1
+                },
+                {
+                    "frame": 583,
+                    "value": 0
+                }
+            ]
+        }
+    }
+}
